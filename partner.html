@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-e5tIXWLmETqlgotPmahTdOfHHtF7vUjivcmndkqjY8Q=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wm+PwVTVQB9h42wNnvyUq/AcuwpP+C0L/SGxEEiVliM=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,12 +31,12 @@
     "imports": {
       "./js/a11y.js": "./js/a11y.js?v=2e8e03ec6d",
       "./js/admin-bilanz.js": "./js/admin-bilanz.js?v=c37572a6f4",
-      "./js/admin-partner.js": "./js/admin-partner.js?v=7c94f53a7a",
+      "./js/admin-partner.js": "./js/admin-partner.js?v=71e21bf3a1",
       "./js/admin.js": "./js/admin.js?v=c56851ab63",
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
-      "./js/api.js": "./js/api.js?v=e37be5c320",
+      "./js/api.js": "./js/api.js?v=a89365e1d1",
       "./js/app.js": "./js/app.js?v=36258d8901",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
@@ -77,7 +77,7 @@
       "./js/dash-money.js": "./js/dash-money.js?v=1bfbc56203",
       "./js/dash-network.js": "./js/dash-network.js?v=fec34b21f7",
       "./js/dash-obsdata.js": "./js/dash-obsdata.js?v=800b31c135",
-      "./js/dash-partner.js": "./js/dash-partner.js?v=c5279a75e0",
+      "./js/dash-partner.js": "./js/dash-partner.js?v=39b533bd6e",
       "./js/dash-profile.js": "./js/dash-profile.js?v=d64a161e18",
       "./js/dash-start.js": "./js/dash-start.js?v=19702535f8",
       "./js/dash-stats.js": "./js/dash-stats.js?v=2d5450ae6c",
@@ -140,7 +140,7 @@
       "./js/overlay-usage.js": "./js/overlay-usage.js?v=c51b368be2",
       "./js/overlay.js": "./js/overlay.js?v=2c09b8c996",
       "./js/pad-page.js": "./js/pad-page.js?v=8984584ab0",
-      "./js/partner-page.js": "./js/partner-page.js?v=9a4a301b8b",
+      "./js/partner-page.js": "./js/partner-page.js?v=a3ec67ac29",
       "./js/pet-species.js": "./js/pet-species.js?v=ccc5a9c9c9",
       "./js/pet.js": "./js/pet.js?v=d40129fa2c",
       "./js/platform-gate.js": "./js/platform-gate.js?v=f7bbf2bf31",
@@ -229,9 +229,21 @@
         <li><i class="ph ph-users-three" aria-hidden="true"></i><span><b id="pa-req-followers">500</b> Follower auf Twitch</span></li>
         <li><i class="ph ph-broadcast" aria-hidden="true"></i><span><b id="pa-req-streams">8</b> Streams in den letzten 30 Tagen, bei denen StreamHelp mitläuft</span></li>
         <li id="pa-req-overlay-li" hidden><i class="ph ph-monitor-play" aria-hidden="true"></i><span>An mindestens <b id="pa-req-overlay">0</b> Tagen im Monat das StreamHelp-Overlay in OBS</span></li>
-        <li id="pa-req-visible"><i class="ph ph-eye" aria-hidden="true"></i><span><b>StreamHelp sichtbar</b>: z. B. Panel unter dem Stream oder dein Werbe-Link (Dashboard → „Freunde werben“) in der Bio – gekennzeichnet als „Werbung“, weil es dafür Geld gibt</span></li>
+        <li id="pa-req-hours-li"><i class="ph ph-clock" aria-hidden="true"></i><span><b id="pa-req-hours">20</b> Stunden live in den letzten 30 Tagen</span></li>
+        <li id="pa-req-viewers-li"><i class="ph ph-eye" aria-hidden="true"></i><span>Im Schnitt mindestens <b id="pa-req-viewers">5</b> Zuschauer</span></li>
       </ul>
-      <p class="pa-note">Follower und Streams prüft StreamHelp automatisch. Ob StreamHelp bei dir sichtbar ist, schauen wir uns einmal von Hand an. Die Plätze sind begrenzt: <span id="pa-slots">gerade 20 Plätze</span>.</p>
+      <p class="pa-note">Alles prüft StreamHelp automatisch, gemessen über deine Streams mit StreamHelp. Hast du alles, liest und bestätigst du im Dashboard die <a href="#richtlinien">Partner-Richtlinien</a> und bewirbst dich. Die Plätze sind begrenzt: <span id="pa-slots">gerade 20 Plätze</span>.</p>
+    </section>
+
+    <section class="pr-table-wrap" aria-labelledby="richtlinien">
+      <h2 id="richtlinien">Partner-Richtlinien</h2>
+      <ul class="pr-list pa-req">
+        <li><i class="ph ph-hash" aria-hidden="true"></i><span><b>Videos mit #StreamHelpPartner und @streamhelpofficial:</b> Postest du als Partner ein Video – auf TikTok, Instagram, YouTube (Shorts), X oder einer anderen Plattform –, in dem StreamHelp vorkommt oder das aus deinem Stream mit StreamHelp stammt, benutzt du den Hashtag <b>#StreamHelpPartner</b> und markierst <b>@streamhelpofficial</b>.</span></li>
+        <li><i class="ph ph-megaphone" aria-hidden="true"></i><span><b>Als Werbung kennzeichnen:</b> Weil du als Partner Geld bekommst, kennzeichnest du solche Videos und Hinweise auf StreamHelp als „Werbung“ bzw. „Anzeige“ – oder mit der Werbe-Markierung der Plattform (z. B. „Bezahlte Partnerschaft“).</span></li>
+        <li><i class="ph ph-gift" aria-hidden="true"></i><span><b>Faire Verlosungen:</b> Verlosungen mit StreamHelp-Preisen sind kostenlos, nur für Follower, jeder einmal – ohne dich und dein Team.</span></li>
+        <li><i class="ph ph-shield-check" aria-hidden="true"></i><span><b>Echte Zahlen:</b> Keine gekauften Follower oder Zuschauer, keine Viewbots. Es gelten die Regeln von Twitch und der jeweiligen Plattform.</span></li>
+      </ul>
+      <p class="pa-note">Die Richtlinien bestätigst du bei der Bewerbung. Wer sich nicht daran hält, bekommt für den Monat keine Prämie; bei groben oder wiederholten Verstößen endet die Partnerschaft.</p>
     </section>
 
     <section class="pr-table-wrap" aria-labelledby="pa-prizes-title">
@@ -254,10 +266,10 @@
       <h2 id="pa-faq-title">Fragen</h2>
       <details><summary>Warum ist StreamHelp kostenlos?</summary><p>Weil Tools für kleine und mittlere Streamer nicht hinter einer Bezahlschranke stecken sollen. StreamHelp verdient nur noch an der <a href="sponsoring.html">Sponsoring-Börse</a> eine Vermittlungsgebühr, wenn eine Firma über uns abrechnet.</p></details>
       <details><summary>Was war mit Pro und MAX?</summary><p>Beide werden nicht mehr verkauft. Alles, was dazugehörte, ist jetzt für alle frei – ohne Abzeichen und ohne Sperre.</p></details>
-      <details><summary>Wie werde ich Partner?</summary><p>Melde dich an und öffne im Dashboard „Partner“. Dort siehst du deinen Stand bei jeder Anforderung. Sind alle grün, bewirbst du dich mit einem Klick und schreibst dazu, wo StreamHelp bei dir zu sehen ist. Wir melden uns meist innerhalb weniger Tage.</p></details>
+      <details><summary>Wie werde ich Partner?</summary><p>Melde dich an und öffne im Dashboard „Partner“. Dort siehst du deinen Stand bei jeder Anforderung. Sind alle grün, liest und bestätigst du die Partner-Richtlinien und bewirbst dich mit einem Klick. Wir melden uns meist innerhalb weniger Tage.</p></details>
       <details><summary>Wann und wie bekomme ich die Prämie?</summary><p>Für jeden Kalendermonat, in dem du alle Anforderungen erfüllst, zahlen wir bis zum 15. des Folgemonats per Überweisung. Deine Bankverbindung fragen wir per E-Mail ab – sie wird nicht im Dashboard gespeichert. Den Stand jeder Prämie siehst du im Dashboard.</p></details>
       <details><summary>Muss ich die Prämie versteuern?</summary><p>Ja, die Prämie ist ein Einkommen. Du bekommst dafür eine Gutschrift. Wie du sie versteuerst (z. B. als sonstige Einkünfte oder über ein Gewerbe), hängt von dir ab – im Zweifel frag eine Steuerberatung.</p></details>
-      <details><summary>Muss ich etwas als Werbung kennzeichnen?</summary><p>Ja. Weil du für das Zeigen von StreamHelp Geld bekommst, kennzeichne Panel, Link oder Hinweis deutlich mit „Werbung“ oder „Anzeige“. Verlosungen mit StreamHelp-Preisen sagst du als „Verlosung mit StreamHelp“ an.</p></details>
+      <details><summary>Muss ich etwas als Werbung kennzeichnen?</summary><p>Ja. Weil du als Partner Geld bekommst, kennzeichnest du Videos mit #StreamHelpPartner und andere Hinweise auf StreamHelp deutlich mit „Werbung“ oder „Anzeige“. Verlosungen mit StreamHelp-Preisen sagst du als „Verlosung mit StreamHelp“ an.</p></details>
       <details><summary>Wer darf bei den Verlosungen mitmachen?</summary><p>Follower deines Kanals; jeder einmal. Du selbst und dein Team machen nicht mit. Bei Spielen mit Altersfreigabe gilt die Freigabe auch für den Gewinn.</p></details>
     </section>
 
@@ -267,9 +279,9 @@
       <ol>
         <li><b>Anbieter.</b> Anbieter des Partner-Programms ist der im <a href="impressum.html">Impressum</a> genannte Betreiber von StreamHelp. Ergänzend gelten die <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>.</li>
         <li><b>Wer mitmachen kann.</b> Inhaber eines bei StreamHelp freigeschalteten Twitch-Kanals ab 18 Jahren mit einem Bankkonto im SEPA-Raum. Ein Anspruch auf Aufnahme besteht nicht; die Zahl der Plätze ist begrenzt.</li>
-        <li><b>Anforderungen.</b> Es gelten die Anforderungen, die zu Beginn des jeweiligen Monats auf dieser Seite stehen (z. B. Follower, Streams mit StreamHelp, StreamHelp sichtbar). Follower und Streams misst StreamHelp selbst; maßgeblich sind diese Messwerte.</li>
-        <li><b>Prämie.</b> Für jeden Kalendermonat, in dem du als aktiver Partner alle Anforderungen erfüllst, zahlt StreamHelp die zu Monatsbeginn genannte Prämie als Vergütung dafür, dass du StreamHelp in deinem Kanal zeigst. Gezahlt wird bis zum 15. des Folgemonats per Überweisung mit Gutschrift. Steuern und Abgaben auf die Prämie trägst du selbst. Ist die Prämie bereits umsatzsteuerpflichtig (z. B. weil du ein Gewerbe ohne Kleinunternehmerregelung hast), sag uns das vorher.</li>
-        <li><b>Kennzeichnung.</b> Hinweise auf StreamHelp kennzeichnest du deutlich als Werbung („Werbung“ oder „Anzeige“). Du hältst dabei die Regeln von Twitch ein.</li>
+        <li><b>Anforderungen.</b> Es gelten die Anforderungen, die zu Beginn des jeweiligen Monats auf dieser Seite stehen (z. B. Follower, Streams mit StreamHelp, Stunden live, Ø Zuschauer). Diese Werte misst StreamHelp selbst; maßgeblich sind diese Messwerte.</li>
+        <li><b>Prämie.</b> Für jeden Kalendermonat, in dem du als aktiver Partner alle Anforderungen erfüllst, zahlt StreamHelp die zu Monatsbeginn genannte Prämie als Vergütung für deine Partnerschaft, insbesondere die Videos und Hinweise nach den Partner-Richtlinien. Gezahlt wird bis zum 15. des Folgemonats per Überweisung mit Gutschrift. Steuern und Abgaben auf die Prämie trägst du selbst. Ist die Prämie bereits umsatzsteuerpflichtig (z. B. weil du ein Gewerbe ohne Kleinunternehmerregelung hast), sag uns das vorher.</li>
+        <li><b>Partner-Richtlinien und Kennzeichnung.</b> Du hältst dich an die <a href="#richtlinien">Partner-Richtlinien</a>, die du bei der Bewerbung bestätigst: Videos, die du als Partner postest, tragen #StreamHelpPartner und markieren @streamhelpofficial. Hinweise auf StreamHelp kennzeichnest du deutlich als Werbung („Werbung“ oder „Anzeige“). Du hältst dabei die Regeln von Twitch und der jeweiligen Plattform ein. Verstößt du gegen die Richtlinien, entfällt die Prämie für den betroffenen Monat.</li>
         <li><b>Verlosungen.</b> StreamHelp stellt die Preise und übergibt sie an die Gewinner. Du veranstaltest die Verlosung in deinem Kanal mit der StreamHelp-Verlosung: kostenlos, nur für Follower, jeder einmal, ohne dich und dein Team. Du gibst nur den Twitch-Namen des Gewinners an StreamHelp weiter. Bei Spenden für soziale Projekte zahlt StreamHelp den Betrag direkt an die Organisation; eine Auszahlung an den Gewinner gibt es nicht. Spiele und Inhalte mit Altersfreigabe gehen nur an Gewinner, die alt genug sind.</li>
         <li><b>Fairness.</b> Gekaufte Follower oder Zuschauer, Viewbots, gefälschte Streams oder ähnliche Tricks führen zum sofortigen Ende der Partnerschaft; Prämien für betroffene Monate entfallen und werden zurückgefordert.</li>
         <li><b>Laufzeit.</b> Die Partnerschaft läuft unbefristet. Beide Seiten können sie jederzeit zum Monatsende beenden, per E-Mail genügt. Aus wichtigem Grund (z. B. nach Punkt 7 oder bei schweren Verstößen gegen die Nutzungsbedingungen) geht es sofort.</li>
