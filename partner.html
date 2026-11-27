@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6nRr6RLHv/pIGwyXUP0Ftb/PNbEF8I74ioFDJhWCSzY=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-e5tIXWLmETqlgotPmahTdOfHHtF7vUjivcmndkqjY8Q=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,12 +31,12 @@
     "imports": {
       "./js/a11y.js": "./js/a11y.js?v=2e8e03ec6d",
       "./js/admin-bilanz.js": "./js/admin-bilanz.js?v=c37572a6f4",
-      "./js/admin-partner.js": "./js/admin-partner.js?v=3127ef4790",
+      "./js/admin-partner.js": "./js/admin-partner.js?v=7c94f53a7a",
       "./js/admin.js": "./js/admin.js?v=c56851ab63",
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
-      "./js/api.js": "./js/api.js?v=3e2be5e19e",
+      "./js/api.js": "./js/api.js?v=e37be5c320",
       "./js/app.js": "./js/app.js?v=36258d8901",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
@@ -77,7 +77,7 @@
       "./js/dash-money.js": "./js/dash-money.js?v=1bfbc56203",
       "./js/dash-network.js": "./js/dash-network.js?v=fec34b21f7",
       "./js/dash-obsdata.js": "./js/dash-obsdata.js?v=800b31c135",
-      "./js/dash-partner.js": "./js/dash-partner.js?v=396e894a4b",
+      "./js/dash-partner.js": "./js/dash-partner.js?v=c5279a75e0",
       "./js/dash-profile.js": "./js/dash-profile.js?v=d64a161e18",
       "./js/dash-start.js": "./js/dash-start.js?v=19702535f8",
       "./js/dash-stats.js": "./js/dash-stats.js?v=2d5450ae6c",
@@ -140,7 +140,7 @@
       "./js/overlay-usage.js": "./js/overlay-usage.js?v=c51b368be2",
       "./js/overlay.js": "./js/overlay.js?v=2c09b8c996",
       "./js/pad-page.js": "./js/pad-page.js?v=8984584ab0",
-      "./js/partner-page.js": "./js/partner-page.js?v=724b3219c5",
+      "./js/partner-page.js": "./js/partner-page.js?v=9a4a301b8b",
       "./js/pet-species.js": "./js/pet-species.js?v=ccc5a9c9c9",
       "./js/pet.js": "./js/pet.js?v=d40129fa2c",
       "./js/platform-gate.js": "./js/platform-gate.js?v=f7bbf2bf31",
@@ -212,7 +212,7 @@
       </article>
       <article class="pr-plan is-pro">
         <h2>Partner <span class="pr-chip">Partner</span></h2>
-        <p class="pr-price"><b id="pa-bonus">15 €</b><span>Prämie im Monat</span></p>
+        <p class="pr-price"><b id="pa-bonus">10 €</b><span>Prämie im Monat</span></p>
         <p class="pr-plan-sub">Alles aus Kostenlos, dazu:</p>
         <ul class="pr-list">
           <li><i class="ph ph-hand-coins" aria-hidden="true"></i><span><b>Feste Monatsprämie</b> – für jeden Monat, in dem du die Anforderungen erfüllst</span></li>
@@ -226,12 +226,12 @@
     <section class="pr-table-wrap" aria-labelledby="pa-req-title">
       <h2 id="pa-req-title">Das brauchst du</h2>
       <ul class="pr-list pa-req" id="pa-req">
-        <li><i class="ph ph-users-three" aria-hidden="true"></i><span><b id="pa-req-followers">250</b> Follower auf Twitch</span></li>
+        <li><i class="ph ph-users-three" aria-hidden="true"></i><span><b id="pa-req-followers">500</b> Follower auf Twitch</span></li>
         <li><i class="ph ph-broadcast" aria-hidden="true"></i><span><b id="pa-req-streams">8</b> Streams in den letzten 30 Tagen, bei denen StreamHelp mitläuft</span></li>
-        <li><i class="ph ph-monitor-play" aria-hidden="true"></i><span>An mindestens <b id="pa-req-overlay">4</b> Tagen im Monat das StreamHelp-Overlay in OBS</span></li>
+        <li id="pa-req-overlay-li" hidden><i class="ph ph-monitor-play" aria-hidden="true"></i><span>An mindestens <b id="pa-req-overlay">0</b> Tagen im Monat das StreamHelp-Overlay in OBS</span></li>
         <li id="pa-req-visible"><i class="ph ph-eye" aria-hidden="true"></i><span><b>StreamHelp sichtbar</b>: z. B. Panel unter dem Stream oder dein Werbe-Link (Dashboard → „Freunde werben“) in der Bio – gekennzeichnet als „Werbung“, weil es dafür Geld gibt</span></li>
       </ul>
-      <p class="pa-note">Follower, Streams und Overlay-Tage prüft StreamHelp automatisch. Ob StreamHelp bei dir sichtbar ist, schauen wir uns einmal von Hand an. Die Plätze sind begrenzt: <span id="pa-slots">gerade 20 Plätze</span>.</p>
+      <p class="pa-note">Follower und Streams prüft StreamHelp automatisch. Ob StreamHelp bei dir sichtbar ist, schauen wir uns einmal von Hand an. Die Plätze sind begrenzt: <span id="pa-slots">gerade 20 Plätze</span>.</p>
     </section>
 
     <section class="pr-table-wrap" aria-labelledby="pa-prizes-title">
@@ -267,7 +267,7 @@
       <ol>
         <li><b>Anbieter.</b> Anbieter des Partner-Programms ist der im <a href="impressum.html">Impressum</a> genannte Betreiber von StreamHelp. Ergänzend gelten die <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>.</li>
         <li><b>Wer mitmachen kann.</b> Inhaber eines bei StreamHelp freigeschalteten Twitch-Kanals ab 18 Jahren mit einem Bankkonto im SEPA-Raum. Ein Anspruch auf Aufnahme besteht nicht; die Zahl der Plätze ist begrenzt.</li>
-        <li><b>Anforderungen.</b> Es gelten die Anforderungen, die zu Beginn des jeweiligen Monats auf dieser Seite stehen (Follower, Streams mit StreamHelp, Tage mit StreamHelp-Overlay, StreamHelp sichtbar). Follower, Streams und Overlay-Tage misst StreamHelp selbst; maßgeblich sind diese Messwerte.</li>
+        <li><b>Anforderungen.</b> Es gelten die Anforderungen, die zu Beginn des jeweiligen Monats auf dieser Seite stehen (z. B. Follower, Streams mit StreamHelp, StreamHelp sichtbar). Follower und Streams misst StreamHelp selbst; maßgeblich sind diese Messwerte.</li>
         <li><b>Prämie.</b> Für jeden Kalendermonat, in dem du als aktiver Partner alle Anforderungen erfüllst, zahlt StreamHelp die zu Monatsbeginn genannte Prämie als Vergütung dafür, dass du StreamHelp in deinem Kanal zeigst. Gezahlt wird bis zum 15. des Folgemonats per Überweisung mit Gutschrift. Steuern und Abgaben auf die Prämie trägst du selbst. Ist die Prämie bereits umsatzsteuerpflichtig (z. B. weil du ein Gewerbe ohne Kleinunternehmerregelung hast), sag uns das vorher.</li>
         <li><b>Kennzeichnung.</b> Hinweise auf StreamHelp kennzeichnest du deutlich als Werbung („Werbung“ oder „Anzeige“). Du hältst dabei die Regeln von Twitch ein.</li>
         <li><b>Verlosungen.</b> StreamHelp stellt die Preise und übergibt sie an die Gewinner. Du veranstaltest die Verlosung in deinem Kanal mit der StreamHelp-Verlosung: kostenlos, nur für Follower, jeder einmal, ohne dich und dein Team. Du gibst nur den Twitch-Namen des Gewinners an StreamHelp weiter. Bei Spenden für soziale Projekte zahlt StreamHelp den Betrag direkt an die Organisation; eine Auszahlung an den Gewinner gibt es nicht. Spiele und Inhalte mit Altersfreigabe gehen nur an Gewinner, die alt genug sind.</li>
