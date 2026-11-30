@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fTZRowbmGo/gdUSUBWSZTGIPualy+gzKn4RlK8yvXok=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-byb2LBl0Eo6Vu/NuymjwoCcaJ7dJ7+DJsAynBujmnOY=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,7 +32,7 @@
       "./js/a11y.js": "./js/a11y.js?v=2e8e03ec6d",
       "./js/admin-bilanz.js": "./js/admin-bilanz.js?v=c37572a6f4",
       "./js/admin-partner.js": "./js/admin-partner.js?v=3e1126986d",
-      "./js/admin.js": "./js/admin.js?v=0d79bdb227",
+      "./js/admin.js": "./js/admin.js?v=ac06e62e73",
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
@@ -173,7 +173,7 @@
       "./js/youtube-chat.js": "./js/youtube-chat.js?v=bf81b00d4e",
       "./js/youtube-connect.js": "./js/youtube-connect.js?v=dee2b757f5",
       "./js/vendor/three-console.min.js": "./js/vendor/three-console.min.js?v=fdeadfdf0e",
-      "./js/vendor/yami-landing.js": "./js/vendor/yami-landing.js?v=51316bad8c"
+      "./js/vendor/yami-landing.js": "./js/vendor/yami-landing.js?v=34608b5ac4"
     }
   }</script>
   <script type="module">import './js/partner-page.js';</script>
@@ -275,7 +275,9 @@
 
     <section class="pa-terms" aria-labelledby="bedingungen" id="pa-terms">
       <h2 id="bedingungen">Partner-Bedingungen</h2>
+      <!-- vor-start:partner (entfernt node tools/launch.mjs --gewerbe) -->
       <p class="pa-draft"><b>Ab 1. Januar 2027:</b> Diese Bedingungen gelten ab dem Start des Partner-Programms am 1. Januar 2027. Prämien gibt es erstmals für Januar 2027; vorher wird nichts gezahlt.</p>
+      <!-- /vor-start:partner -->
       <ol>
         <li><b>Anbieter.</b> Anbieter des Partner-Programms ist der im <a href="impressum.html">Impressum</a> genannte Betreiber von StreamHelp. Ergänzend gelten die <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>.</li>
         <li><b>Wer mitmachen kann.</b> Inhaber eines bei StreamHelp freigeschalteten Twitch-Kanals ab 18 Jahren mit einem Bankkonto im SEPA-Raum. Ein Anspruch auf Aufnahme besteht nicht; die Zahl der Plätze ist begrenzt.</li>

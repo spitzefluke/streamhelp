@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fTZRowbmGo/gdUSUBWSZTGIPualy+gzKn4RlK8yvXok=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-byb2LBl0Eo6Vu/NuymjwoCcaJ7dJ7+DJsAynBujmnOY=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -107,7 +107,7 @@
   <link rel="stylesheet" href="css/phosphor.css?v=22df15b4b6">
   <link rel="stylesheet" href="css/consent.css?v=942aa7d09e">
   <link rel="stylesheet" href="css/landing.css?v=09fbc34ea3">
-  <link rel="stylesheet" href="css/yami.css?v=414a6010cd">
+  <link rel="stylesheet" href="css/yami.css?v=664ef40294">
   <link rel="stylesheet" href="css/shell.css?v=1a32eda6b4">
   <!-- Nur fürs Dashboard: blockiert die Startseite nicht (media="print"), js/app.js schaltet sie ein (data-late) -->
   <link rel="stylesheet" href="css/shell-app.css?v=0381a0b179" media="print" data-late>
@@ -123,7 +123,7 @@
       "./js/a11y.js": "./js/a11y.js?v=2e8e03ec6d",
       "./js/admin-bilanz.js": "./js/admin-bilanz.js?v=c37572a6f4",
       "./js/admin-partner.js": "./js/admin-partner.js?v=3e1126986d",
-      "./js/admin.js": "./js/admin.js?v=0d79bdb227",
+      "./js/admin.js": "./js/admin.js?v=ac06e62e73",
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
@@ -264,7 +264,7 @@
       "./js/youtube-chat.js": "./js/youtube-chat.js?v=bf81b00d4e",
       "./js/youtube-connect.js": "./js/youtube-connect.js?v=dee2b757f5",
       "./js/vendor/three-console.min.js": "./js/vendor/three-console.min.js?v=fdeadfdf0e",
-      "./js/vendor/yami-landing.js": "./js/vendor/yami-landing.js?v=51316bad8c"
+      "./js/vendor/yami-landing.js": "./js/vendor/yami-landing.js?v=34608b5ac4"
     }
   }</script>
   <script type="module">import './js/app.js';</script>
@@ -286,7 +286,7 @@
 
   <!-- ============ STARTSEITE (öffentlich) ============
        Look „Sumi & Blut“: Die bewegten Teile (Kopfzeile, Parallax-Hero, Katana-Schnitt, Showcase, Schritte, Funktionen,
-       Preise, Abschluss) baut React aus landing-yami/ (gebaut nach js/vendor/yami-landing.js, Stile css/yami.css) in die
+       Abschluss) baut React aus landing-yami/ (gebaut nach js/vendor/yami-landing.js, Stile css/yami.css) in die
        Plätze [data-yami]. Die Teile dazwischen bleiben HTML, weil js/app.js und js/landing.js sie füllen (Live-Zahlen,
        Kanäle, KI-Hilfe, Kontakt) – Stile in css/landing.css (unter .nct). [data-yami-bg] = Hintergrund mit Parallaxe. -->
   <div id="landing" class="landing nct yami" hidden>
@@ -297,7 +297,7 @@
       <div class="yk-ssr">
         <nav class="yk-ssr-nav" aria-label="Hauptmenü">
           <a href="./" class="yk-ssr-brand"><img src="assets/favicon.svg" width="26" height="26" alt="">StreamHelp</a>
-          <a href="#funktionen">Funktionen</a><a href="#start">So startest du</a><a href="#preise">Preise</a><a href="#faq">FAQ</a><a href="ueber-uns.html">Über uns</a>
+          <a href="#funktionen">Funktionen</a><a href="#start">So startest du</a><a href="#faq">FAQ</a><a href="ueber-uns.html">Über uns</a>
         </nav>
         <header class="yk-ssr-hero">
           <p class="nc-eyebrow">Für Twitch-Streamer und ihre Zuschauer</p>
@@ -347,16 +347,6 @@
             <li><h3>Eine Browserquelle für alles</h3><p>Overlay, Alerts, Laufband und Timer in einer einzigen OBS-Quelle.</p></li>
             <li><h3>Raid-Schutz mit einem Klick</h3><p>Ein Klick pausiert alle Aktionen, Kanalpunkte gehen zurück.</p></li>
             <li><h3>Mods freigeben und wieder sperren</h3><p>Nur was der Streamer freigibt – mit einem Klick wieder weg.</p></li>
-          </ul>
-        </section>
-        <section class="yk-ssr-sec" id="preise" aria-labelledby="ssr-preise">
-          <p class="nc-eyebrow">Preise</p>
-          <h2 id="ssr-preise">Alles kostenlos</h2>
-          <p class="nc-text">Chat-Bot, Alerts, Overlay, Design-Bibliothek und alle Content-Ideen sind kostenlos – ohne Abo. Aktive Streamer können StreamHelp-Partner werden und bekommen dafür Geld und Preise für ihre Community.</p>
-          <ul class="yk-ssr-grid">
-            <li><h3>Zuschauer · 0 €</h3><p>Fortnite-Bingo mit eigener Karte, Glücksrad drehen und abstimmen, das Haustier im Chat füttern, den Streamer mit Kanalpunkten ärgern.</p></li>
-            <li><h3>Streamer · 0 € (für immer kostenlos)</h3><p>Alerts mit eigenem Design, eine Browserquelle für alles, Chat-Bot und eigene Befehle, Twitch-Gesundheitscheck alle 30 Minuten, Mods freigeben und wieder sperren.</p></li>
-            <li><h3>Partner · 0 € plus Monatsprämie</h3><p>Alles aus dem Streamer-Paket, dazu eine feste Prämie für jeden aktiven Monat und Preise für Verlosungen in deiner Community: Game-Preise, Gutscheine und Spenden für soziale Projekte. <a href="partner.html">Kostenlos &amp; Partner</a></p></li>
           </ul>
         </section>
       </div>
