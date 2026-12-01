@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K4FkdMTAKTR+c00kOM8B+IiZESL/H7qJZAbUi3G6RgY=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wYh5VJEgfYQMRZl47QR2QVc7uV+8mkCanGWm3uN6Ewc=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -110,7 +110,7 @@
   <link rel="stylesheet" href="css/yami.css?v=664ef40294">
   <link rel="stylesheet" href="css/shell.css?v=1a32eda6b4">
   <!-- Nur fürs Dashboard: blockiert die Startseite nicht (media="print"), js/app.js schaltet sie ein (data-late) -->
-  <link rel="stylesheet" href="css/shell-app.css?v=0381a0b179" media="print" data-late>
+  <link rel="stylesheet" href="css/shell-app.css?v=d6c06d4e45" media="print" data-late>
   <link rel="stylesheet" href="css/prank-fx.css?v=82d09df5b9" media="print" data-late>
   <link rel="stylesheet" href="css/bingo.css?v=41f5ca23ab" media="print" data-late>
   <link rel="stylesheet" href="css/pet.css?v=810a0995fc" media="print" data-late>
@@ -122,14 +122,15 @@
     "imports": {
       "./js/a11y.js": "./js/a11y.js?v=2e8e03ec6d",
       "./js/admin-bilanz.js": "./js/admin-bilanz.js?v=c37572a6f4",
+      "./js/admin-konto.js": "./js/admin-konto.js?v=a71df7e5f8",
       "./js/admin-partner.js": "./js/admin-partner.js?v=3e1126986d",
       "./js/admin-projects.js": "./js/admin-projects.js?v=1570c14f8c",
-      "./js/admin.js": "./js/admin.js?v=f86d2b951e",
+      "./js/admin.js": "./js/admin.js?v=fa43d9d32e",
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
-      "./js/api.js": "./js/api.js?v=a89365e1d1",
-      "./js/app.js": "./js/app.js?v=36258d8901",
+      "./js/api.js": "./js/api.js?v=6868dc0ba0",
+      "./js/app.js": "./js/app.js?v=61deac44a6",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
       "./js/bingo.js": "./js/bingo.js?v=1b500b0cd6",
@@ -247,7 +248,7 @@
       "./js/rexi-sfx.js": "./js/rexi-sfx.js?v=a1036a43c2",
       "./js/screen-holes.js": "./js/screen-holes.js?v=ebb20f0416",
       "./js/secret-store.js": "./js/secret-store.js?v=086d5c4808",
-      "./js/security.js": "./js/security.js?v=a1ce6f8be8",
+      "./js/security.js": "./js/security.js?v=6d9117ab75",
       "./js/shop.js": "./js/shop.js?v=fcc50151a8",
       "./js/social-icons.js": "./js/social-icons.js?v=5a363186bc",
       "./js/sponsor-files.js": "./js/sponsor-files.js?v=211bbc805d",
@@ -728,7 +729,7 @@
         <button class="sb-item" type="button" data-page="twitch" data-for="team" title="Twitch-Verbindung"><i class="sb-ico ph ph-twitch-logo" aria-hidden="true"></i><span class="sb-label">Twitch-Verbindung</span><span class="sb-short" aria-hidden="true">Twitch</span><span class="sb-badge" id="sb-alert-badge" hidden>!</span></button>
         <button class="sb-item" type="button" data-page="mods" data-for="team" title="Mods"><i class="sb-ico ph ph-users-three" aria-hidden="true"></i><span class="sb-label">Mods</span><span class="sb-short" aria-hidden="true">Mods</span></button>
         <button class="sb-item" type="button" data-page="artist" title="Artist-Bereich"><i class="sb-ico ph ph-paint-brush" aria-hidden="true"></i><span class="sb-label">Artist-Bereich</span><span class="sb-short" aria-hidden="true">Artist</span></button>
-        <button class="sb-item" type="button" data-page="security" title="Sicherheit"><i class="sb-ico ph ph-lock-key" aria-hidden="true"></i><span class="sb-label">Sicherheit</span><span class="sb-short" aria-hidden="true">Sicherheit</span></button>
+        <button class="sb-item" type="button" data-page="security" title="Konto &amp; Sicherheit"><i class="sb-ico ph ph-lock-key" aria-hidden="true"></i><span class="sb-label">Konto &amp; Sicherheit</span><span class="sb-short" aria-hidden="true">Konto</span></button>
         </div>
         <p class="sb-empty" id="sb-empty" hidden>Kein Bereich gefunden.</p>
       </nav>
@@ -796,7 +797,7 @@
                 <i class="ph ph-swap" aria-hidden="true"></i><span class="pop-item-text">Kanal wechseln<small id="channel-name"></small></span>
                 <span class="channel-chip-ava" id="channel-avatar" aria-hidden="true"></span>
               </button>
-              <button class="pop-item" type="button" data-goto="security"><i class="ph ph-lock-key" aria-hidden="true"></i>Sicherheit</button>
+              <button class="pop-item" type="button" data-goto="security"><i class="ph ph-lock-key" aria-hidden="true"></i>Konto &amp; Sicherheit</button>
               <a class="pop-item" href="partner.html" target="_blank" rel="noopener"><i class="ph ph-seal-check" aria-hidden="true"></i>Kostenlos &amp; Partner</a>
               <!-- Bezahltes Pro-Abo (Stripe-Kundenportal: Zahlungsart, Rechnungen, kündigen) – nur für den Inhaber (js/app.js) -->
               <button id="acct-billing" class="pop-item" type="button" hidden><i class="ph ph-credit-card" aria-hidden="true"></i><span class="pop-item-text">Abo verwalten<small id="acct-billing-sub"></small></span></button>
@@ -1450,7 +1451,7 @@
           <div class="dash-cards" id="stats-slot"></div>
         </section>
 
-        <!-- Sicherheit: Zwei-Faktor-Anmeldung, Geräte, Export (js/security.js) -->
+        <!-- Konto & Sicherheit: E-Mail/Passwort, 2FA, Geräte, Mail-Einstellungen, Protokoll, Export, Löschen (js/security.js) -->
         <section class="page" data-page="security" hidden>
           <div class="dash-cards" id="security-slot"></div>
         </section>
