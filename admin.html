@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wYh5VJEgfYQMRZl47QR2QVc7uV+8mkCanGWm3uN6Ewc=' 'sha256-1ui2VcY3Yi8XsSAiEp60aGoilmBOTdTRqWU9HU02x90='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-oPT2/I4pW1H2o+w9Z7WIu5bSA/nKhJu773Q2jrbClVU=' 'sha256-1ui2VcY3Yi8XsSAiEp60aGoilmBOTdTRqWU9HU02x90='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="css/fonts.css?v=15040c6dc7">
   <link rel="stylesheet" href="css/phosphor.css?v=22df15b4b6">
   <link rel="stylesheet" href="css/style.css?v=dddf0b603c">
-  <link rel="stylesheet" href="css/admin.css?v=87abaee071">
+  <link rel="stylesheet" href="css/admin.css?v=02880c1395">
   <link rel="stylesheet" href="css/console-touch.css?v=312455117a">
   <!-- versions:start (node tools/stamp-versions.mjs) -->
   <script type="importmap">{
@@ -25,11 +25,11 @@
       "./js/admin-konto.js": "./js/admin-konto.js?v=a71df7e5f8",
       "./js/admin-partner.js": "./js/admin-partner.js?v=3e1126986d",
       "./js/admin-projects.js": "./js/admin-projects.js?v=1570c14f8c",
-      "./js/admin.js": "./js/admin.js?v=fa43d9d32e",
+      "./js/admin.js": "./js/admin.js?v=8e59677d40",
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
-      "./js/api.js": "./js/api.js?v=6868dc0ba0",
+      "./js/api.js": "./js/api.js?v=7715c15e3e",
       "./js/app.js": "./js/app.js?v=61deac44a6",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
@@ -519,7 +519,7 @@
           <div class="table-wrap">
             <table class="users">
               <thead>
-                <tr><th>Name</th><th>Angemeldet über</th><th>E-Mail</th><th>Registriert</th><th>Letzter Login</th><th>Bestätigt</th><th>Admin</th></tr>
+                <tr><th>Name</th><th>Angemeldet über</th><th>E-Mail</th><th>Registriert</th><th>Letzter Login</th><th>Bestätigt</th><th>Admin</th><th><span class="sr-only">Löschen</span></th></tr>
               </thead>
               <tbody id="users"></tbody>
             </table>
@@ -621,6 +621,32 @@
             <button id="security-check" class="btn btn--outline btn--sm" type="button">Jetzt prüfen</button>
           </div>
           <ul id="security" class="security-list"><li class="muted">Noch nicht geprüft.</li></ul>
+        </section>
+
+        <section class="panel panel--wide" aria-labelledby="sessions-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="sessions-title">Admin-Sitzungen auf der Webseite</h2>
+              <p class="panel-sub">Beendet jede Anmeldung des internen Admin-Kontos auf der Webseite – auf allen Geräten, auch „Webseite als Admin“ und die Console. Im Notfall direkt nach dem Ändern von ADMIN_PASSWORD (docs/NOTFALLPLAN.md).</p>
+            </div>
+            <button id="site-signout" class="btn btn--outline btn--sm adm-danger" type="button">Alle Admin-Sitzungen beenden</button>
+          </div>
+          <p id="site-signout-msg" class="check-result" role="status"></p>
+        </section>
+
+        <section class="panel panel--wide" aria-labelledby="orphans-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="orphans-title">Verwaiste Sound-Dateien</h2>
+              <p class="panel-sub">Sounds der Zuschauer im Speicher, zu denen es keinen Eintrag mehr gibt (z. B. nach abgebrochenem Hochladen). Sie sind öffentlich erreichbar, solange sie dort liegen.</p>
+            </div>
+            <button id="orphans-check" class="btn btn--outline btn--sm" type="button">Suchen</button>
+          </div>
+          <ul id="orphans" class="security-list"><li class="muted">Noch nicht gesucht.</li></ul>
+          <div class="adm-actions-row">
+            <button id="orphans-delete" class="btn btn--outline btn--sm adm-danger" type="button" hidden>Diese Dateien löschen</button>
+          </div>
+          <p id="orphans-msg" class="check-result" role="status"></p>
         </section>
 
         <section class="panel panel--wide" aria-labelledby="providers-title">
