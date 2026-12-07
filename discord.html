@@ -2,20 +2,20 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HI1vKqTjV27VCx66DjMhEuVLVOSvBcWpFDbvsh/NOpQ=' 'sha256-mMbsRVtLXqAHBEKLPqH73WGP6uZa0em8FYAN5lpYMTU='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wUwKlcFGbKjsxQt88B38pd+TydOt+MzWJ62uWFJfc1E=' 'sha256-mMbsRVtLXqAHBEKLPqH73WGP6uZa0em8FYAN5lpYMTU='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
-  <title>DiscordHelp · StreamHelp</title>
-  <meta name="description" content="DiscordHelp – die Discord-App von StreamHelp: Benachrichtigungen, Tickets, Willkommen und Rollen-Auswahl.">
+  <title>StreamHelp Bot für Discord · Live-Meldungen, Tickets, Willkommen</title>
+  <meta name="description" content="Der StreamHelp Bot für deinen Discord-Server: Live-Meldungen für Twitch, YouTube und TikTok, Tickets mit Vorlagen, Willkommen und Rollen – kostenlos.">
   <meta name="theme-color" content="#0b0714">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/fonts.css?v=15040c6dc7">
   <link rel="stylesheet" href="css/phosphor.css?v=22df15b4b6">
   <link rel="stylesheet" href="css/style.css?v=dddf0b603c">
   <link rel="stylesheet" href="css/shell-app.css?v=d6c06d4e45">
-  <link rel="stylesheet" href="css/discordhelp.css?v=45d772038a">
+  <link rel="stylesheet" href="css/discordhelp.css?v=8db89cecd0">
   <!-- DiscordHelp (js/discordhelp-app.js): eigenes Menü für die Discord-App. Erreichbar über Dashboard → „DiscordHelp“.
        Server-Teil: Edge Function discordhelp, Migration …_discord_help.sql, Anleitung docs/DISCORDHELP.md -->
   <!-- versions:start (node tools/stamp-versions.mjs) -->
@@ -31,7 +31,7 @@
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
       "./js/api.js": "./js/api.js?v=a5edaba336",
-      "./js/app.js": "./js/app.js?v=bf5beb51a7",
+      "./js/app.js": "./js/app.js?v=7b212bdb6f",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
       "./js/bingo.js": "./js/bingo.js?v=1b500b0cd6",
@@ -76,7 +76,7 @@
       "./js/dash-start.js": "./js/dash-start.js?v=19702535f8",
       "./js/dash-stats.js": "./js/dash-stats.js?v=2d5450ae6c",
       "./js/defaults.js": "./js/defaults.js?v=1388aea5a3",
-      "./js/discordhelp-app.js": "./js/discordhelp-app.js?v=46c8ec9675",
+      "./js/discordhelp-app.js": "./js/discordhelp-app.js?v=20e80d72cb",
       "./js/emote-anim.js": "./js/emote-anim.js?v=aaf9fedce0",
       "./js/emote-store.js": "./js/emote-store.js?v=4059f38cc5",
       "./js/emotes-page.js": "./js/emotes-page.js?v=87fb199b65",
@@ -182,6 +182,96 @@
       <a id="dh-gate-login" class="btn btn--primary btn--sm" href="index.html#login" hidden>Anmelden</a>
       <a id="dh-gate-back" class="btn btn--ghost btn--sm" href="index.html" hidden>Zum Dashboard</a>
     </div>
+  </div>
+
+  <!-- Startseite für Besucher (z. B. aus dem App-Verzeichnis von Discord): nicht angemeldet, ohne Kanal oder Kanal wartet auf Freischaltung -->
+  <div id="dh-welcome" class="dhw" hidden>
+    <header class="dhw-top">
+      <a class="dhw-home" href="index.html"><img src="assets/favicon.svg" alt="" width="30" height="30"><b>Stream<span>Help</span></b></a>
+      <a class="dhw-toplink" href="index.html">Zur Startseite <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+    </header>
+
+    <main class="dhw-main">
+      <section class="dhw-hero">
+        <div class="dhw-hero-text">
+          <p class="dhw-kicker"><i class="ph ph-discord-logo" aria-hidden="true"></i> Für deinen Discord-Server</p>
+          <h1>Der <span>StreamHelp Bot</span> für deine Community</h1>
+          <p class="dhw-lead">Live-Meldungen, Tickets, Willkommen und Rollen – kostenlos und in zwei Minuten eingerichtet. Alles stellst du bequem hier im Browser ein.</p>
+
+          <div class="dhw-card" id="dhw-cta" aria-live="polite">
+            <div data-mode="login">
+              <h2>Anmelden und loslegen</h2>
+              <div class="dhw-buttons">
+                <button type="button" class="btn dhw-btn-twitch" id="dhw-twitch" hidden><i class="ph ph-twitch-logo" aria-hidden="true"></i> Mit Twitch anmelden</button>
+                <a class="btn btn--ghost" id="dhw-email" href="index.html#login"><i class="ph ph-envelope-simple" aria-hidden="true"></i> Mit E-Mail anmelden</a>
+              </div>
+              <p class="dhw-small">Neu bei StreamHelp? Mit der Anmeldung über Twitch ist dein Konto sofort angelegt. Danach kommst du direkt hierher zurück.</p>
+            </div>
+            <div data-mode="apply" hidden>
+              <h2><i class="ph ph-sparkle" aria-hidden="true"></i> Fast geschafft</h2>
+              <p>Angemeldet als <b data-who>…</b>. Für den Bot braucht dein Twitch-Kanal einen StreamHelp-Zugang – das dauert eine Minute.</p>
+              <div class="dhw-buttons">
+                <a class="btn btn--primary" id="dhw-apply" href="index.html"><i class="ph ph-twitch-logo" aria-hidden="true"></i> Kanal anmelden</a>
+                <button type="button" class="btn btn--ghost" data-signout><i class="ph ph-sign-out" aria-hidden="true"></i> Anderes Konto</button>
+              </div>
+            </div>
+            <div data-mode="pending" hidden>
+              <h2><i class="ph ph-hourglass-medium" aria-hidden="true"></i> Dein Kanal wird geprüft</h2>
+              <p>Danke, <b data-who>…</b>! Sobald das StreamHelp-Team deinen Kanal freigeschaltet hat, fügst du den Bot hier mit einem Klick deinem Server hinzu. Wir schicken dir dann eine E-Mail.</p>
+              <div class="dhw-buttons">
+                <a class="btn btn--primary" href="index.html">Zum Dashboard</a>
+                <button type="button" class="btn btn--ghost" data-signout><i class="ph ph-sign-out" aria-hidden="true"></i> Anderes Konto</button>
+              </div>
+            </div>
+            <p class="dhw-error" id="dhw-error" hidden></p>
+          </div>
+        </div>
+
+        <div class="dhw-preview" aria-hidden="true">
+          <div class="dhw-msg">
+            <img class="dhw-avatar" src="assets/bot-icon.svg" alt="" width="40" height="40">
+            <div class="dhw-msg-body">
+              <p class="dhw-msg-head"><b>StreamHelp Bot</b> <span class="dhw-app">APP</span> <small>Heute um 19:58</small></p>
+              <p>@Live-Ping <b>deinkanal</b> ist jetzt live! 🎉</p>
+              <div class="dhw-embed">
+                <p class="dhw-embed-title">Ranked bis Diamant – heute klappt's! 💎</p>
+                <p class="dhw-embed-sub">Valorant · twitch.tv/deinkanal</p>
+                <div class="dhw-embed-img"><i class="ph ph-broadcast"></i><span>LIVE</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="dhw-msg dhw-msg--small">
+            <img class="dhw-avatar" src="assets/bot-icon.svg" alt="" width="40" height="40">
+            <div class="dhw-msg-body">
+              <p class="dhw-msg-head"><b>StreamHelp Bot</b> <span class="dhw-app">APP</span></p>
+              <p>Willkommen auf dem Server, <b>@Mia</b>! 👋 Schau in #regeln vorbei.</p>
+              <div class="dhw-chips"><span>🎫 Support</span><span>🛡️ Mod werden</span><span>🎨 Fanart</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dhw-features" aria-label="Was der Bot kann">
+        <article><i class="ph ph-broadcast" aria-hidden="true"></i><h3>Live-Meldungen</h3><p>Automatisch posten, wenn du auf Twitch live gehst – dazu neue YouTube-Videos und TikToks.</p></article>
+        <article><i class="ph ph-ticket" aria-hidden="true"></i><h3>Tickets mit Vorlagen</h3><p>Support, Mod-Bewerbung, Entbannung und mehr: Formular per Knopf, privater Kanal, Verlauf im Log.</p></article>
+        <article><i class="ph ph-hand-waving" aria-hidden="true"></i><h3>Willkommen</h3><p>Eigene Begrüßung im Kanal oder per Direktnachricht, Auto-Rolle für neue Mitglieder.</p></article>
+        <article><i class="ph ph-megaphone" aria-hidden="true"></i><h3>Rollen &amp; Ankündigungen</h3><p>Rollen per Knopf selbst wählen, schöne Ankündigungen senden, <code>/zeitplan</code> und <code>/live</code>.</p></article>
+      </section>
+
+      <section class="dhw-steps" aria-label="So geht's">
+        <h2>So geht's</h2>
+        <ol>
+          <li><b>Anmelden</b><span>mit Twitch oder E-Mail</span></li>
+          <li><b>„Zu Discord hinzufügen“</b><span>und deinen Server auswählen</span></li>
+          <li><b>Einstellen</b><span>Kanäle, Texte und Vorlagen – fertig</span></li>
+        </ol>
+        <p class="dhw-small"><i class="ph ph-shield-check" aria-hidden="true"></i> Der Bot liest keine Chat-Nachrichten und bekommt nur die Rechte, die er braucht.</p>
+      </section>
+    </main>
+
+    <footer class="dhw-foot">
+      <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+    </footer>
   </div>
 
   <div id="dh-app" class="dh" hidden>
