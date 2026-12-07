@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 480" width="1360" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0930"/>
+      <stop offset="0.55" stop-color="#1b1665"/>
+      <stop offset="1" stop-color="#2d3194"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="45%" r="45%">
+      <stop offset="0" stop-color="#78b900" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#78b900" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tri" x1="0" y1="123" x2="0" y2="379" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b40b8"/><stop offset="1" stop-color="#2a2d8f"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#05041a" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="1360" height="480" fill="url(#bg)"/>
+  <rect width="1360" height="480" fill="url(#glow)"/>
+  <!-- Netz im Hintergrund (wie im Logo) -->
+  <g stroke="#78b900" stroke-opacity="0.16" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M40 60L230 150L150 330L380 410M230 150L420 70L560 200L380 410M560 200L150 330"/>
+    <path d="M1040 30L1180 140L1320 60M1180 140L1250 330L1100 440M1250 330L1360 280M1040 30L960 200L1100 440"/>
+  </g>
+  <g fill="#78b900" fill-opacity="0.28">
+    <circle cx="230" cy="150" r="8"/><circle cx="150" cy="330" r="7"/><circle cx="420" cy="70" r="6"/><circle cx="560" cy="200" r="8"/><circle cx="380" cy="410" r="7"/>
+    <circle cx="1180" cy="140" r="8"/><circle cx="1250" cy="330" r="7"/><circle cx="960" cy="200" r="6"/><circle cx="1320" cy="60" r="6"/>
+  </g>
+  <!-- Logo -->
+  <g transform="translate(560 220) scale(0.95) translate(-366 -252)" filter="url(#sh)">
+    <path d="M286 154V348L456 251Z" fill="url(#tri)" stroke="url(#tri)" stroke-width="56" stroke-linejoin="round"/>
+    <g stroke-linecap="round" fill="none">
+      <path d="M296 157.5L382.5 310M279.5 265L337.5 231" stroke="#2c8a1f" stroke-width="7.5"/>
+      <path d="M279 178Q279 151 305 156L445 236Q466 252 445 268L305 348Q279 356 279 326Z" stroke="#78b900" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M277.5 212.5L337.5 231L389 201M337.5 231L456 255M279.5 265L382.5 310" stroke="#78b900" stroke-width="7.5"/>
+    </g>
+    <g fill="#78b900">
+      <circle cx="296" cy="157.5" r="8.5"/><circle cx="277.5" cy="212.5" r="10"/><circle cx="337.5" cy="231" r="11"/>
+      <circle cx="389" cy="201" r="11"/><circle cx="279.5" cy="265" r="8.5"/><circle cx="382.5" cy="310" r="8.5"/><circle cx="456" cy="255" r="5"/>
+    </g>
+  </g>
+  <!-- Schrift -->
+  <g font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" filter="url(#sh)">
+    <text x="700" y="215" font-size="96" font-weight="800" fill="#ffffff" letter-spacing="-2">Stream<tspan fill="#8fd400">Help</tspan></text>
+    <text x="704" y="282" font-size="38" font-weight="600" fill="#c9cdf5">Alerts · Tickets · Welcome</text>
+    <text x="704" y="336" font-size="28" font-weight="500" fill="#8f94d8">streamhelp.de</text>
+  </g>
+</svg>
