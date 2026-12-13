@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eKzAbjP/3eMCO0XBG1Y1+HbecXAYTPIABmH6OeJqtDI=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EiTcxew4RSOr2Dz+LDdFOVJ6I5nygMnjdGMgJ73Z5dc=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -129,8 +129,8 @@
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=863b5a2311",
-      "./js/api.js": "./js/api.js?v=5e3b4d0c1a",
-      "./js/app.js": "./js/app.js?v=4f18f6319d",
+      "./js/api.js": "./js/api.js?v=6c28e759d2",
+      "./js/app.js": "./js/app.js?v=dc269adaf5",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
       "./js/bingo.js": "./js/bingo.js?v=1b500b0cd6",
@@ -613,7 +613,7 @@
           <button type="button" class="au-btn au-btn-icon" data-alert-close aria-label="Hinweis schließen"><i class="ph ph-x" aria-hidden="true"></i></button>
         </div>
 
-        <!-- Anbieter: nur die in Supabase eingeschalteten (js/app.js: setupSocial) -->
+        <!-- Anmelden nur mit Twitch oder E-Mail (js/app.js: setupSocial; Twitch nur, wenn in Supabase eingeschaltet) -->
         <div id="social" class="au-social" hidden>
           <div class="au-stack" data-twitch-wrap>
             <button type="button" class="au-btn au-btn-primary au-btn-twitch" data-provider="twitch">
@@ -625,24 +625,6 @@
               <i class="ph ph-arrow-right au-twitch-go" aria-hidden="true"></i>
             </button>
             <p class="au-hint au-hint--icon"><i class="ph ph-shield-check" aria-hidden="true"></i><span>Am schnellsten – und nötig, wenn du selbst streamst. Dein Passwort sehen wir nie.</span></p>
-          </div>
-
-          <div class="au-stack" data-more>
-            <p class="au-hint" data-more-label>Oder weiter mit</p>
-            <div class="au-pgrid">
-              <button type="button" class="au-btn au-btn-secondary au-btn-provider" data-provider="discord"><span class="au-picon au-picon--discord" aria-hidden="true"></span><i class="ph ph-circle-notch au-spin" aria-hidden="true"></i>Discord</button>
-              <button type="button" class="au-btn au-btn-secondary au-btn-provider" data-provider="google"><span class="au-picon au-picon--google" aria-hidden="true"></span><i class="ph ph-circle-notch au-spin" aria-hidden="true"></i>Google</button>
-              <button type="button" class="au-btn au-btn-secondary au-btn-provider" data-provider="github"><span class="au-picon au-picon--github" aria-hidden="true"></span><i class="ph ph-circle-notch au-spin" aria-hidden="true"></i>GitHub</button>
-              <button type="button" class="au-btn au-btn-secondary au-btn-provider" data-provider="spotify" aria-expanded="false" aria-controls="spotify-note"><span class="au-picon au-picon--spotify" aria-hidden="true"></span><i class="ph ph-circle-notch au-spin" aria-hidden="true"></i>Spotify</button>
-            </div>
-            <p class="au-hint au-hint--icon" data-last-note hidden><i class="ph ph-clock-counter-clockwise" aria-hidden="true"></i><span data-last-text></span></p>
-            <div class="au-box" id="spotify-note" role="status" hidden>
-              <p class="au-box-text"><i class="ph ph-info" aria-hidden="true"></i><span>Spotify klappt nur mit Konten, die der Streamer freigeschaltet hat – die Spotify-App ist noch im Entwicklungsmodus.</span></p>
-              <div class="au-row">
-                <button type="button" class="au-btn au-btn-secondary" data-spotify-go>Trotzdem mit Spotify</button>
-                <button type="button" class="au-btn au-btn-ghost" data-spotify-close>Lieber Twitch nehmen</button>
-              </div>
-            </div>
           </div>
 
           <p class="au-or"><span>oder mit E-Mail</span></p>
