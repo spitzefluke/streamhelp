@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KIiFZ1zBoAWb8S2cw7Ga69IJ22SNjd8HSd75sbmJAYY=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2tdNx/MCR2C0mRlmGMJvTp3OWDal/tWyXXiCJFhhcwE=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -103,14 +103,14 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preload" href="assets/fonts/Phosphor.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/fonts.css?v=15040c6dc7">
-  <link rel="stylesheet" href="css/style.css?v=4e0ad6461f">
+  <link rel="stylesheet" href="css/style.css?v=bfd350b966">
   <link rel="stylesheet" href="css/phosphor.css?v=22df15b4b6">
   <link rel="stylesheet" href="css/consent.css?v=942aa7d09e">
   <link rel="stylesheet" href="css/landing.css?v=100d9b48b4">
   <link rel="stylesheet" href="css/yami.css?v=664ef40294">
   <link rel="stylesheet" href="css/shell.css?v=503cfa0ad7">
   <!-- Nur fürs Dashboard: blockiert die Startseite nicht (media="print"), js/app.js schaltet sie ein (data-late) -->
-  <link rel="stylesheet" href="css/shell-app.css?v=53bdd0a34a" media="print" data-late>
+  <link rel="stylesheet" href="css/shell-app.css?v=4f89627bcf" media="print" data-late>
   <link rel="stylesheet" href="css/prank-fx.css?v=82d09df5b9" media="print" data-late>
   <link rel="stylesheet" href="css/bingo.css?v=41f5ca23ab" media="print" data-late>
   <link rel="stylesheet" href="css/pet.css?v=810a0995fc" media="print" data-late>
@@ -129,8 +129,8 @@
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=b54cc5febf",
-      "./js/api.js": "./js/api.js?v=9d8481cc1f",
-      "./js/app.js": "./js/app.js?v=813b1a466d",
+      "./js/api.js": "./js/api.js?v=f6174de38b",
+      "./js/app.js": "./js/app.js?v=cd903ae30b",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
       "./js/bingo.js": "./js/bingo.js?v=1b500b0cd6",
@@ -141,6 +141,7 @@
       "./js/brand-colors.js": "./js/brand-colors.js?v=4cadf11bf4",
       "./js/challenge.js": "./js/challenge.js?v=e9003437a5",
       "./js/channel.js": "./js/channel.js?v=ccf56b445c",
+      "./js/chat-emotes.js": "./js/chat-emotes.js?v=966e494f2f",
       "./js/config.js": "./js/config.js?v=9983d070cb",
       "./js/consent.js": "./js/consent.js?v=c698a67e69",
       "./js/console-app.js": "./js/console-app.js?v=f72c4e57e5",
@@ -176,7 +177,7 @@
       "./js/dash-start.js": "./js/dash-start.js?v=19702535f8",
       "./js/dash-stats.js": "./js/dash-stats.js?v=2d5450ae6c",
       "./js/defaults.js": "./js/defaults.js?v=1388aea5a3",
-      "./js/discordhelp-app.js": "./js/discordhelp-app.js?v=2e60182132",
+      "./js/discordhelp-app.js": "./js/discordhelp-app.js?v=05848e5a5a",
       "./js/emote-anim.js": "./js/emote-anim.js?v=aaf9fedce0",
       "./js/emote-store.js": "./js/emote-store.js?v=4059f38cc5",
       "./js/emotes-page.js": "./js/emotes-page.js?v=87fb199b65",
@@ -219,8 +220,8 @@
       "./js/kuendigen.js": "./js/kuendigen.js?v=9478ee88ee",
       "./js/landing.js": "./js/landing.js?v=1e86762ef9",
       "./js/launch.js": "./js/launch.js?v=65fbf72d46",
-      "./js/library.js": "./js/library.js?v=18de8e88ef",
-      "./js/look-builder.js": "./js/look-builder.js?v=7fb22ef480",
+      "./js/library.js": "./js/library.js?v=3e7a3806e9",
+      "./js/look-builder.js": "./js/look-builder.js?v=cafbd055ad",
       "./js/mod-ideas.js": "./js/mod-ideas.js?v=680e894dba",
       "./js/mod-minecraft.js": "./js/mod-minecraft.js?v=548e34f339",
       "./js/mods-page.js": "./js/mods-page.js?v=c7cfb42098",
@@ -233,7 +234,7 @@
       "./js/overlay-modules.js": "./js/overlay-modules.js?v=e582495e55",
       "./js/overlay-stage.js": "./js/overlay-stage.js?v=1709d9784b",
       "./js/overlay-usage.js": "./js/overlay-usage.js?v=c51b368be2",
-      "./js/overlay.js": "./js/overlay.js?v=1ab039b396",
+      "./js/overlay.js": "./js/overlay.js?v=52e2ffbee6",
       "./js/pad-page.js": "./js/pad-page.js?v=8984584ab0",
       "./js/partner-page.js": "./js/partner-page.js?v=4e217b7e64",
       "./js/pet-species.js": "./js/pet-species.js?v=ccc5a9c9c9",
@@ -263,7 +264,7 @@
       "./js/tiktok-ideas.js": "./js/tiktok-ideas.js?v=81e45bb5c2",
       "./js/tour.js": "./js/tour.js?v=c499758325",
       "./js/tts-voice.js": "./js/tts-voice.js?v=3a37b18618",
-      "./js/twitch-chat.js": "./js/twitch-chat.js?v=1b6eb8553c",
+      "./js/twitch-chat.js": "./js/twitch-chat.js?v=04e6943970",
       "./js/watch-import.js": "./js/watch-import.js?v=ee7e14f2c7",
       "./js/wheel.js": "./js/wheel.js?v=d81e65a827",
       "./js/youtube-chat.js": "./js/youtube-chat.js?v=bf81b00d4e",
@@ -1203,10 +1204,14 @@
                 <article class="dash-card bm-card" id="botmove-card" data-pane="move" hidden></article>
                 <article class="dash-card" id="watch-card" data-pane="watch" hidden>
                   <header class="dash-card-head"><span class="dash-ico" aria-hidden="true">⏱️</span><div><h2>Watchtime</h2><p class="dash-status" id="watch-status">Wird geladen …</p></div></header>
+                  <div class="watch-tools">
+                    <input type="search" id="watch-search" placeholder="Zuschauer suchen …" aria-label="Zuschauer in der Watchtime suchen" maxlength="25" autocomplete="off">
+                    <button type="button" class="btn btn--ghost btn--sm" id="watch-more" aria-expanded="false">Top 100 anzeigen</button>
+                  </div>
                   <ol class="watch-top" id="watch-top"></ol>
                   <!-- Alte Watchtime aus einem anderen Bot (js/watch-import.js), nur für den Streamer -->
                   <div class="watch-import" id="watch-import" data-for="streamer"></div>
-                  <p class="form-hint">Twitch gibt keine alte Zuschauzeit heraus – StreamHelp zählt ab dem ersten Stream mit dem Overlay. Hast du vorher einen anderen Bot genutzt (StreamElements, Streamlabs …), lade dessen Watchtime-Export als CSV hoch; beides wird zusammengezählt. Zählt, solange der Stream live ist und das OBS-Overlay läuft – für alle im Chat (Twitch-Recht „Watchtime“, sonst alle, die in den letzten 10 Minuten geschrieben haben). Im Chat: <code>!watchtime</code> oder <code>!watchtime @name</code>.</p>
+                  <p class="form-hint">Twitch gibt keine alte Zuschauzeit heraus – StreamHelp zählt ab dem ersten Stream nach dem Verbinden. Hast du vorher einen anderen Bot genutzt (StreamElements, Streamlabs …), lade dessen Watchtime-Export als CSV hoch; beides wird zusammengezählt. Zählt jede Minute, solange der Stream live ist – auch ohne laufendes OBS-Overlay – für alle im Chat (bekannte Bots wie Nightbot oder StreamElements zählen nicht) (Twitch-Recht „Watchtime“, sonst alle, die in den letzten 10 Minuten geschrieben haben). Im Chat: <code>!watchtime</code> oder <code>!watchtime @name</code>.</p>
                 </article>
                 <article class="dash-card" data-pane="builtin" hidden>
                   <header class="dash-card-head"><span class="dash-ico" aria-hidden="true">💬</span><div><h2>Chat-Befehle</h2><p class="dash-status">Das tippen Zuschauer in den Twitch-Chat</p></div></header>
@@ -2891,13 +2896,29 @@
                   <label class="toggle obs-row-toggle"><input type="checkbox" name="chplat" checked><span class="toggle-ui" aria-hidden="true"></span>Twitch- bzw. YouTube-Logo vor jedem Namen</label>
                   <label class="toggle obs-row-toggle"><input type="checkbox" name="chstat" checked><span class="toggle-ui" aria-hidden="true"></span>Verbindung anzeigen (Twitch verbunden, YouTube live)</label>
                   <label class="obs-row" title="Mit verbundenem YouTube-Kanal (Twitch-Verbindung → YouTube) kommt der Chat der laufenden Sendung von selbst dazu"><span>YouTube</span><input type="text" name="yt" maxlength="80" placeholder="@Kanalname – oder YouTube verbinden" autocomplete="off" spellcheck="false"></label>
-                  <label class="obs-row"><span>Stil</span><select name="chstyle"><option value="card" selected>Karte</option><option value="bubble">Sprechblasen</option><option value="clean">Schlicht – nur Text</option></select></label>
+                  <p class="obs-row-sub">Aussehen</p>
+                  <label class="obs-row"><span>Stil</span><select name="chstyle"><option value="card" selected>Karte</option><option value="bubble">Sprechblasen</option><option value="clean">Schlicht – nur Text</option><option value="compact">Kompakt – enge Zeilen</option><option value="neon">Neon</option><option value="light">Hell</option><option value="tag">Namensschild</option><option value="terminal">Konsole</option></select></label>
+                  <label class="obs-row"><span>Namen</span><select name="chname"><option value="" selected>in der Twitch-Farbe</option><option value="accent">in der Akzentfarbe</option><option value="white">weiß</option></select></label>
+                  <label class="obs-row"><span>Einblenden</span><select name="chanim"><option value="" selected>passend zum Stil</option><option value="slide">von unten</option><option value="pop">aufploppen</option><option value="fade">sanft</option><option value="none">ohne Bewegung</option></select></label>
+                  <label class="obs-row"><span>Breite</span><input type="range" name="chw" min="60" max="200" step="5" value="100"><output name="chw-out"></output></label>
+                  <label class="obs-row"><span>Emotes</span><input type="range" name="chemote" min="60" max="250" step="10" value="100"><output name="chemote-out"></output></label>
+                  <label class="obs-row" title="Bei Karte, Sprechblasen, Kompakt, Neon, Hell, Namensschild und Konsole"><span>Hintergrund</span><input type="range" name="chbg" min="0" max="100" step="5" value="100"><output name="chbg-out"></output></label>
+                  <label class="toggle obs-row-toggle"><input type="checkbox" name="chbadge" checked><span class="toggle-ui" aria-hidden="true"></span>Abzeichen (Mod, VIP, Abo …) zeigen</label>
+                  <p class="obs-row-sub">Anordnung</p>
+                  <label class="obs-row"><span>Neue</span><select name="chdir"><option value="" selected>unten – alte rutschen nach oben</option><option value="down">oben – alte rutschen nach unten</option></select></label>
+                  <label class="obs-row"><span>Bündig</span><select name="chalign"><option value="" selected>links</option><option value="r">rechts</option></select></label>
                   <label class="obs-row" title="Ganz links: wächst mit den Nachrichten"><span>Höhe</span><input type="range" name="chh" min="15" max="95" step="5" value="15"><output name="chh-out"></output></label>
                   <label class="obs-row"><span>Zeilen</span><input type="range" name="chmax" min="3" max="50" step="1" value="8"><output name="chmax-out"></output></label>
                   <label class="obs-row"><span>Ausblenden</span><select name="chfade"><option value="0" selected>nie – neue verdrängen alte</option><option value="15">nach 15 Sekunden</option><option value="30">nach 30 Sekunden</option><option value="60">nach 1 Minute</option><option value="120">nach 2 Minuten</option></select></label>
+                  <p class="obs-row-sub">Inhalt</p>
+                  <label class="toggle obs-row-toggle"><input type="checkbox" name="chevents" checked><span class="toggle-ui" aria-hidden="true"></span>Abos, Raids, Ankündigungen und Bits als eigene Zeile</label>
+                  <label class="toggle obs-row-toggle"><input type="checkbox" name="chreply" checked><span class="toggle-ui" aria-hidden="true"></span>Bei Antworten zeigen, wem geantwortet wird</label>
+                  <label class="toggle obs-row-toggle"><input type="checkbox" name="chfirst" checked><span class="toggle-ui" aria-hidden="true"></span>Wer zum ersten Mal schreibt, als „neu“ markieren</label>
+                  <label class="toggle obs-row-toggle"><input type="checkbox" name="ch3p"><span class="toggle-ui" aria-hidden="true"></span>Emotes von 7TV, BetterTTV und FrankerFaceZ zeigen</label>
                   <label class="toggle obs-row-toggle"><input type="checkbox" name="chcmd"><span class="toggle-ui" aria-hidden="true"></span>Befehle (!füttern, !change …) auch zeigen</label>
                   <label class="toggle obs-row-toggle"><input type="checkbox" name="chbots"><span class="toggle-ui" aria-hidden="true"></span>Bots (StreamElements, Nightbot …) auch zeigen</label>
-                  <p class="obs-row-hint">Liest den Twitch-Chat des Kanals und – mit YouTube-Kanal – den YouTube-Livechat mit, in einer Liste mit Logo vor jedem Namen. Ohne Login und API-Schlüssel, es wird nichts gespeichert. Gelöschte Nachrichten verschwinden auch hier. YouTube erscheint, sobald dort ein Livestream läuft.</p>
+                  <label class="obs-row" title="Twitch-Login oder Anzeigename, mit Komma getrennt"><span>Nie zeigen</span><input type="text" name="chhide" maxlength="600" placeholder="z. B. meinzweitaccount, spambot" autocomplete="off" spellcheck="false"></label>
+                  <p class="obs-row-hint">Liest den Twitch-Chat des Kanals und – mit YouTube-Kanal – den YouTube-Livechat mit, in einer Liste mit Logo vor jedem Namen. Ohne Login und API-Schlüssel, es wird nichts gespeichert. Gelöschte Nachrichten verschwinden auch hier. YouTube erscheint, sobald dort ein Livestream läuft. Emotes von 7TV, BetterTTV und FrankerFaceZ lädt OBS direkt bei diesen Diensten (nur mit dem Schalter).</p>
                 </div>
               </div>
               <div class="obs-layer" data-layer="pet" style="--lc: #5cc36b">
