@@ -1,0 +1,1 @@
+const n=/[\u0000-\u001f\u007f-\u009f\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\ufeff]/g,r=/:\/\/|www\.|@|\b[a-z0-9-]+\.(?:[a-z]{2,24}|xn--[a-z0-9-]+)\b|\+?\d[\d ()/.-]{6,}\d/i;export function returnText(t,e=200){const u=String(t??"").replace(n," ").replace(/\s+/g," ").trim();return!u||u.length>e||r.test(u)?null:u}
