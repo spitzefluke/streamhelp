@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-uzQ6iW3hze6bumsbQv/27qEHYhF7ZzwgPMYJNGvCUTo=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Nbu3Uw+vTKk5l446SLzUJ6zRdCPuXQr3yGHqEFw4Zys=' 'sha256-PKQ0cxaYvEwlryd+qcMFuNSkqilDmsngZp02uZBhv2s=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co wss://irc-ws.chat.twitch.tv ws://127.0.0.1:* ws://localhost:*; frame-src 'self' https://challenges.cloudflare.com https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -110,7 +110,7 @@
   <link rel="stylesheet" href="css/yami.css?v=664ef40294">
   <link rel="stylesheet" href="css/shell.css?v=503cfa0ad7">
   <!-- Nur fürs Dashboard: blockiert die Startseite nicht (media="print"), js/app.js schaltet sie ein (data-late) -->
-  <link rel="stylesheet" href="css/shell-app.css?v=046c24bdb7" media="print" data-late>
+  <link rel="stylesheet" href="css/shell-app.css?v=d6c6d01442" media="print" data-late>
   <link rel="stylesheet" href="css/prank-fx.css?v=82d09df5b9" media="print" data-late>
   <link rel="stylesheet" href="css/bingo.css?v=41f5ca23ab" media="print" data-late>
   <link rel="stylesheet" href="css/pet.css?v=810a0995fc" media="print" data-late>
@@ -130,7 +130,7 @@
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=b54cc5febf",
       "./js/api.js": "./js/api.js?v=f6174de38b",
-      "./js/app.js": "./js/app.js?v=2624570e67",
+      "./js/app.js": "./js/app.js?v=e40e99db00",
       "./js/areas.js": "./js/areas.js?v=d87a8d457b",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=136eccd608",
@@ -219,7 +219,7 @@
       "./js/i18n-ru.js": "./js/i18n-ru.js?v=1931baed74",
       "./js/i18n-tr.js": "./js/i18n-tr.js?v=a7ccee6bb8",
       "./js/i18n.js": "./js/i18n.js?v=4550a5388d",
-      "./js/intro.js": "./js/intro.js?v=9897202b73",
+      "./js/intro.js": "./js/intro.js?v=1cb62d72a2",
       "./js/kuendigen.js": "./js/kuendigen.js?v=9478ee88ee",
       "./js/landing.js": "./js/landing.js?v=1e86762ef9",
       "./js/launch.js": "./js/launch.js?v=65fbf72d46",
@@ -228,7 +228,7 @@
       "./js/mod-ideas.js": "./js/mod-ideas.js?v=680e894dba",
       "./js/mod-minecraft.js": "./js/mod-minecraft.js?v=548e34f339",
       "./js/mods-page.js": "./js/mods-page.js?v=c7cfb42098",
-      "./js/nav.js": "./js/nav.js?v=b72010648a",
+      "./js/nav.js": "./js/nav.js?v=923428f136",
       "./js/notice.js": "./js/notice.js?v=bf505e5958",
       "./js/obs-setup.js": "./js/obs-setup.js?v=3ab00b3752",
       "./js/obs-ws.js": "./js/obs-ws.js?v=b971c9f274",
@@ -821,48 +821,55 @@
         <div class="sb-sec sb-sec--home" data-for="team">
           <button class="sb-item" type="button" data-page="home" data-for="team" title="Übersicht: Status aller Bereiche"><i class="sb-ico ph ph-squares-four" aria-hidden="true"></i><span class="sb-label">Übersicht</span><span class="sb-short" aria-hidden="true">Start</span></button>
         </div>
-        <!-- Angeheftet und zuletzt benutzt (js/nav.js) -->
+        <!-- Angeheftete Bereiche (Stecknadel, js/nav.js) -->
         <div class="sb-sec sb-sec--quick" id="sb-quick" data-for="team" hidden>
           <p class="sb-group">Schnellzugriff</p>
           <div class="sb-quick-list" id="sb-quick-list"></div>
         </div>
-        <div class="sb-sec">
-          <p class="sb-group">Live</p>
-          <button class="sb-item" type="button" data-page="ideas" title="Content-Ideen"><i class="sb-ico ph ph-film-slate" aria-hidden="true"></i><span class="sb-label">Content-Ideen</span><span class="sb-short" aria-hidden="true">Ideen</span></button>
-          <button class="sb-item" type="button" data-page="bot" data-for="team" title="Bot &amp; Chat"><i class="sb-ico ph ph-robot" aria-hidden="true"></i><span class="sb-label">Bot &amp; Chat</span><span class="sb-short" aria-hidden="true">Bot</span></button>
-          <button class="sb-item" type="button" data-page="points" data-for="team" title="Kanalpunkte"><i class="sb-ico ph ph-ticket" aria-hidden="true"></i><span class="sb-label">Kanalpunkte</span><span class="sb-short" aria-hidden="true">Punkte</span></button>
-          <button class="sb-item" type="button" data-page="guard" data-for="team" title="Raid-Schutz und Soundkäufe pausieren"><i class="sb-ico ph ph-shield-check" aria-hidden="true"></i><span class="sb-label">Raid-Schutz</span><span class="sb-short" aria-hidden="true">Schutz</span></button>
-        </div>
-        <div class="sb-sec" data-for="team">
-          <p class="sb-group">Einrichten</p>
-          <button class="sb-item" type="button" data-page="twitch" data-for="team" title="Twitch-Verbindung"><i class="sb-ico ph ph-twitch-logo" aria-hidden="true"></i><span class="sb-label">Twitch-Verbindung</span><span class="sb-short" aria-hidden="true">Twitch</span><span class="sb-badge" id="sb-alert-badge" hidden>!</span></button>
-          <button class="sb-item" type="button" data-page="overlay" data-for="team" title="Overlay &amp; OBS"><i class="sb-ico ph ph-sliders-horizontal" aria-hidden="true"></i><span class="sb-label">Overlay &amp; OBS</span><span class="sb-short" aria-hidden="true">Overlay</span></button>
-          <button class="sb-item" type="button" data-page="library" data-for="team" title="Design-Bibliothek"><i class="sb-ico ph ph-books" aria-hidden="true"></i><span class="sb-label">Design-Bibliothek</span><span class="sb-short" aria-hidden="true">Designs</span></button>
-          <button class="sb-item" type="button" data-page="mods" data-for="team" title="Mods"><i class="sb-ico ph ph-users-three" aria-hidden="true"></i><span class="sb-label">Mods</span><span class="sb-short" aria-hidden="true">Mods</span></button>
-        </div>
-        <div class="sb-sec" data-for="team">
-          <p class="sb-group">Wachsen</p>
-          <button class="sb-item" type="button" data-page="profile" data-for="team" title="Profil &amp; Zeitplan"><i class="sb-ico ph ph-calendar-blank" aria-hidden="true"></i><span class="sb-label">Profil &amp; Zeitplan</span><span class="sb-short" aria-hidden="true">Profil</span></button>
-          <button class="sb-item" type="button" data-page="stats" data-for="team" title="Statistik"><i class="sb-ico ph ph-chart-line-up" aria-hidden="true"></i><span class="sb-label">Statistik</span><span class="sb-short" aria-hidden="true">Statistik</span></button>
-          <button class="sb-item" type="button" data-page="raids" data-for="team" title="Raid-Netzwerk"><i class="sb-ico ph ph-rocket-launch" aria-hidden="true"></i><span class="sb-label">Raid-Netzwerk</span><span class="sb-short" aria-hidden="true">Raids</span></button>
-          <!-- DiscordHelp: eigene Seite mit eigenem Menü (discord.html, js/discordhelp-app.js); die alte Webhook-Seite steckt dort unter „Webhook (ohne Bot)“ -->
-          <a class="sb-item" href="discord.html" id="sb-discordhelp" data-for="team" title="DiscordHelp – Discord-App mit Tickets, Benachrichtigungen und Willkommen"><i class="sb-ico ph ph-discord-logo" aria-hidden="true"></i><span class="sb-label">DiscordHelp</span><span class="sb-short" aria-hidden="true">Discord</span><span class="sb-badge sb-badge--soon">Neu</span></a>
-        </div>
-        <!-- Seltener gebraucht: eingeklappt, bis man es öffnet (gemerkt) oder dort etwas offen ist -->
-        <div class="sb-sec sb-sec--more" id="sb-more">
-          <p class="sb-group sb-more-title">Mehr</p>
-          <button class="sb-more-btn" id="sb-more-btn" type="button" aria-expanded="false" aria-controls="sb-more-list" title="Weitere Bereiche"><i class="sb-ico ph ph-caret-down" aria-hidden="true"></i><span class="sb-label">Mehr</span><span class="sb-short" aria-hidden="true">Mehr</span><span class="sb-more-count" aria-hidden="true"></span></button>
-          <div class="sb-more-list" id="sb-more-list">
-            <button class="sb-item" type="button" data-page="community" title="Vorschläge &amp; Archiv"><i class="sb-ico ph ph-lightbulb" aria-hidden="true"></i><span class="sb-label">Vorschläge &amp; Archiv</span><span class="sb-short" aria-hidden="true">Archiv</span></button>
-            <button class="sb-item" type="button" data-page="money" data-for="team" title="Trinkgeld &amp; Sponsoren"><i class="sb-ico ph ph-hand-coins" aria-hidden="true"></i><span class="sb-label">Trinkgeld &amp; Sponsoren</span><span class="sb-short" aria-hidden="true">Geld</span></button>
-            <button class="sb-item" type="button" data-page="referrals" data-for="team" title="Freunde werben"><i class="sb-ico ph ph-handshake" aria-hidden="true"></i><span class="sb-label">Freunde werben</span><span class="sb-short" aria-hidden="true">Werben</span></button>
-            <button class="sb-item" type="button" data-page="partner" data-for="team" title="StreamHelp Partner"><i class="sb-ico ph ph-seal-check" aria-hidden="true"></i><span class="sb-label">Partner</span><span class="sb-short" aria-hidden="true">Partner</span></button>
-            <button class="sb-item" type="button" data-page="record" data-for="streamer" title="Video aufnehmen"><i class="sb-ico ph ph-video-camera" aria-hidden="true"></i><span class="sb-label">Video aufnehmen</span><span class="sb-short" aria-hidden="true">Video</span></button>
-            <!-- Emote-Ersteller (emotes.html, kostenlos für alle) -->
-            <a class="sb-item" href="emotes.html" data-for="streamer" title="Emote-Ersteller"><i class="sb-ico ph ph-smiley" aria-hidden="true"></i><span class="sb-label">Emote-Ersteller</span><span class="sb-short" aria-hidden="true">Emotes</span></a>
-            <!-- Game-Mods: in Planung (js/mods-page.js, Ideen in js/mod-ideas.js) -->
+        <!-- Gruppen nach Themen; Überschrift klappt ein (gemerkt), „Menü anpassen“ blendet Bereiche aus (js/nav.js) -->
+        <div class="sb-sec sb-sec--group" id="sb-sec-stream">
+          <button class="sb-group" type="button" data-group="stream" aria-expanded="true" aria-controls="sb-list-stream"><span class="sb-group-label">Im Stream</span><span class="sb-group-meta" aria-hidden="true"></span><i class="ph ph-caret-down sb-group-caret" aria-hidden="true"></i></button>
+          <div class="sb-list" id="sb-list-stream">
+            <button class="sb-item" type="button" data-page="ideas" title="Content-Ideen"><i class="sb-ico ph ph-film-slate" aria-hidden="true"></i><span class="sb-label">Content-Ideen</span><span class="sb-short" aria-hidden="true">Ideen</span></button>
+            <button class="sb-item" type="button" data-page="bot" data-for="team" title="Bot &amp; Chat"><i class="sb-ico ph ph-robot" aria-hidden="true"></i><span class="sb-label">Bot &amp; Chat</span><span class="sb-short" aria-hidden="true">Bot</span></button>
+            <button class="sb-item" type="button" data-page="points" data-for="team" title="Kanalpunkte"><i class="sb-ico ph ph-ticket" aria-hidden="true"></i><span class="sb-label">Kanalpunkte</span><span class="sb-short" aria-hidden="true">Punkte</span></button>
+            <button class="sb-item" type="button" data-page="guard" data-for="team" title="Raid-Schutz und Soundkäufe pausieren"><i class="sb-ico ph ph-shield-check" aria-hidden="true"></i><span class="sb-label">Raid-Schutz</span><span class="sb-short" aria-hidden="true">Schutz</span></button>
             <button class="sb-item" type="button" data-page="gamemods" data-for="team" title="Game-Mods (Minecraft in der Testphase)"><i class="sb-ico ph ph-puzzle-piece" aria-hidden="true"></i><span class="sb-label">Game-Mods</span><span class="sb-short" aria-hidden="true">Mods</span><span class="sb-badge sb-badge--soon">Test</span></button>
+          </div>
+        </div>
+        <div class="sb-sec sb-sec--group" id="sb-sec-design">
+          <button class="sb-group" type="button" data-group="design" aria-expanded="true" aria-controls="sb-list-design"><span class="sb-group-label">Overlay &amp; Design</span><span class="sb-group-meta" aria-hidden="true"></span><i class="ph ph-caret-down sb-group-caret" aria-hidden="true"></i></button>
+          <div class="sb-list" id="sb-list-design">
+            <button class="sb-item" type="button" data-page="overlay" data-for="team" title="Overlay &amp; OBS"><i class="sb-ico ph ph-sliders-horizontal" aria-hidden="true"></i><span class="sb-label">Overlay &amp; OBS</span><span class="sb-short" aria-hidden="true">Overlay</span></button>
+            <button class="sb-item" type="button" data-page="library" data-for="team" title="Design-Bibliothek"><i class="sb-ico ph ph-books" aria-hidden="true"></i><span class="sb-label">Design-Bibliothek</span><span class="sb-short" aria-hidden="true">Designs</span></button>
+            <a class="sb-item" href="emotes.html" data-for="streamer" title="Emote-Ersteller"><i class="sb-ico ph ph-smiley" aria-hidden="true"></i><span class="sb-label">Emote-Ersteller</span><span class="sb-short" aria-hidden="true">Emotes</span></a>
+            <button class="sb-item" type="button" data-page="record" data-for="streamer" title="Video aufnehmen"><i class="sb-ico ph ph-video-camera" aria-hidden="true"></i><span class="sb-label">Video aufnehmen</span><span class="sb-short" aria-hidden="true">Video</span></button>
             <button class="sb-item" type="button" data-page="artist" title="Artist-Bereich"><i class="sb-ico ph ph-paint-brush" aria-hidden="true"></i><span class="sb-label">Artist-Bereich</span><span class="sb-short" aria-hidden="true">Artist</span></button>
+          </div>
+        </div>
+        <div class="sb-sec sb-sec--group" id="sb-sec-community">
+          <button class="sb-group" type="button" data-group="community" aria-expanded="true" aria-controls="sb-list-community"><span class="sb-group-label">Community</span><span class="sb-group-meta" aria-hidden="true"></span><i class="ph ph-caret-down sb-group-caret" aria-hidden="true"></i></button>
+          <div class="sb-list" id="sb-list-community">
+            <button class="sb-item" type="button" data-page="community" title="Vorschläge &amp; Archiv"><i class="sb-ico ph ph-lightbulb" aria-hidden="true"></i><span class="sb-label">Vorschläge &amp; Archiv</span><span class="sb-short" aria-hidden="true">Archiv</span></button>
+            <button class="sb-item" type="button" data-page="mods" data-for="team" title="Mods"><i class="sb-ico ph ph-users-three" aria-hidden="true"></i><span class="sb-label">Mods</span><span class="sb-short" aria-hidden="true">Mods</span></button>
+            <button class="sb-item" type="button" data-page="raids" data-for="team" title="Raid-Netzwerk"><i class="sb-ico ph ph-rocket-launch" aria-hidden="true"></i><span class="sb-label">Raid-Netzwerk</span><span class="sb-short" aria-hidden="true">Raids</span></button>
+            <a class="sb-item" href="discord.html" id="sb-discordhelp" data-for="team" title="DiscordHelp – Discord-App mit Tickets, Benachrichtigungen und Willkommen"><i class="sb-ico ph ph-discord-logo" aria-hidden="true"></i><span class="sb-label">DiscordHelp</span><span class="sb-short" aria-hidden="true">Discord</span><span class="sb-badge sb-badge--soon">Neu</span></a>
+          </div>
+        </div>
+        <div class="sb-sec sb-sec--group" id="sb-sec-channel" data-for="team">
+          <button class="sb-group" type="button" data-group="channel" aria-expanded="true" aria-controls="sb-list-channel"><span class="sb-group-label">Kanal &amp; Einnahmen</span><span class="sb-group-meta" aria-hidden="true"></span><i class="ph ph-caret-down sb-group-caret" aria-hidden="true"></i></button>
+          <div class="sb-list" id="sb-list-channel">
+            <button class="sb-item" type="button" data-page="profile" data-for="team" title="Profil &amp; Zeitplan"><i class="sb-ico ph ph-calendar-blank" aria-hidden="true"></i><span class="sb-label">Profil &amp; Zeitplan</span><span class="sb-short" aria-hidden="true">Profil</span></button>
+            <button class="sb-item" type="button" data-page="stats" data-for="team" title="Statistik"><i class="sb-ico ph ph-chart-line-up" aria-hidden="true"></i><span class="sb-label">Statistik</span><span class="sb-short" aria-hidden="true">Statistik</span></button>
+            <button class="sb-item" type="button" data-page="money" data-for="team" title="Trinkgeld &amp; Sponsoren"><i class="sb-ico ph ph-hand-coins" aria-hidden="true"></i><span class="sb-label">Trinkgeld &amp; Sponsoren</span><span class="sb-short" aria-hidden="true">Geld</span></button>
+            <button class="sb-item" type="button" data-page="partner" data-for="team" title="StreamHelp Partner"><i class="sb-ico ph ph-seal-check" aria-hidden="true"></i><span class="sb-label">Partner</span><span class="sb-short" aria-hidden="true">Partner</span></button>
+            <button class="sb-item" type="button" data-page="referrals" data-for="team" title="Freunde werben"><i class="sb-ico ph ph-handshake" aria-hidden="true"></i><span class="sb-label">Freunde werben</span><span class="sb-short" aria-hidden="true">Werben</span></button>
+          </div>
+        </div>
+        <div class="sb-sec sb-sec--group" id="sb-sec-settings">
+          <button class="sb-group" type="button" data-group="settings" aria-expanded="true" aria-controls="sb-list-settings"><span class="sb-group-label">Einstellungen</span><span class="sb-group-meta" aria-hidden="true"></span><i class="ph ph-caret-down sb-group-caret" aria-hidden="true"></i></button>
+          <div class="sb-list" id="sb-list-settings">
+            <button class="sb-item" type="button" data-page="twitch" data-for="team" title="Twitch-Verbindung"><i class="sb-ico ph ph-twitch-logo" aria-hidden="true"></i><span class="sb-label">Twitch-Verbindung</span><span class="sb-short" aria-hidden="true">Twitch</span><span class="sb-badge" id="sb-alert-badge" hidden>!</span></button>
             <button class="sb-item" type="button" data-page="security" title="Konto &amp; Sicherheit"><i class="sb-ico ph ph-lock-key" aria-hidden="true"></i><span class="sb-label">Konto &amp; Sicherheit</span><span class="sb-short" aria-hidden="true">Konto</span></button>
           </div>
         </div>
@@ -871,6 +878,7 @@
       <div class="sb-foot">
         <button id="install-btn" class="sb-item" type="button" title="Als App installieren" hidden><i class="sb-ico ph ph-device-mobile" aria-hidden="true"></i><span class="sb-label">App installieren</span><span class="sb-short" aria-hidden="true">App</span></button>
         <button id="updates-btn" class="sb-item" type="button" title="Neuigkeiten" hidden><i class="sb-ico ph ph-sparkle" aria-hidden="true"></i><span class="sb-label">Was ist neu</span><span class="sb-short" aria-hidden="true">Neu</span><span class="sb-badge" hidden></span></button>
+        <button id="nav-edit-btn" class="sb-item" type="button" data-for="team" title="Menü anpassen: Bereiche anheften oder ausblenden"><i class="sb-ico ph ph-pencil-simple" aria-hidden="true"></i><span class="sb-label">Menü anpassen</span><span class="sb-short" aria-hidden="true">Menü</span></button>
         <button id="tour-btn" class="sb-item" type="button" title="Einführung"><i class="sb-ico ph ph-compass" aria-hidden="true"></i><span class="sb-label">Einführung</span><span class="sb-short" aria-hidden="true">Hilfe</span></button>
         <a id="admin-btn" class="sb-item" href="admin.html" hidden title="Admin-Bereich"><i class="sb-ico ph ph-gear-six" aria-hidden="true"></i><span class="sb-label">Admin-Bereich</span><span class="sb-short" aria-hidden="true">Admin</span></a>
       </div>
@@ -1695,6 +1703,25 @@
   </dialog>
 
   <!-- „Was ist neu“ (js/platform-notices.js) -->
+  <!-- Menü anpassen: Bereiche anheften oder ausblenden (js/nav.js) -->
+  <dialog id="nav-edit-dialog" class="dialog dialog--account" aria-labelledby="nav-edit-title">
+    <div class="dialog-head">
+      <div>
+        <p class="eyebrow">Seitenleiste</p>
+        <h2 id="nav-edit-title">Menü anpassen</h2>
+      </div>
+      <button class="icon-btn" type="button" data-close aria-label="Schließen">&times;</button>
+    </div>
+    <div class="account-body">
+      <p class="nav-edit-lead"><i class="ph ph-push-pin" aria-hidden="true"></i> Anheften: steht oben im Schnellzugriff und auf dem Handy in der Leiste unten. Schalter aus: verschwindet aus dem Menü.</p>
+      <div class="nav-edit-list" id="nav-edit-list"></div>
+      <p class="nav-edit-note" id="nav-edit-note"></p>
+      <div class="account-actions">
+        <button type="button" class="btn btn--ghost" id="nav-edit-reset"><i class="ph ph-arrow-counter-clockwise" aria-hidden="true"></i> Zurücksetzen</button>
+        <button type="button" class="btn btn--primary" data-close>Fertig</button>
+      </div>
+    </div>
+  </dialog>
   <dialog id="updates-dialog" class="dialog dialog--account" aria-labelledby="updates-title">
     <div class="dialog-head">
       <div>
