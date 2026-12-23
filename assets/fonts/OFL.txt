@@ -1,4 +1,4 @@
-Schriften in diesem Ordner (außer Phosphor, siehe Phosphor-LICENSE.txt) – alle unter der SIL Open Font License 1.1:
+Schriften in diesem Ordner (außer Phosphor, siehe Phosphor-LICENSE.txt, und den vier Schriften unter Apache 2.0, siehe unten) – alle unter der SIL Open Font License 1.1:
 
 Barlow, Barlow Condensed – Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
 Inter – Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
@@ -7,6 +7,22 @@ JetBrains Mono – Copyright 2020 The JetBrains Mono Project Authors (https://gi
 Anton – Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont)
 Chakra Petch – Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch)
 Yuji Boku – Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)
+Press Start 2P – Copyright 2012 The Press Start 2P Project Authors (cody@zone38.net), with Reserved Font Name "Press Start 2P"
+Cinzel – Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+Fredoka – Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+Creepster – Copyright (c) 2011, Font Diner, Inc (diner@fontdiner.com), with Reserved Font Names "Creepster"
+Orbitron – Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron)
+Monoton – Copyright (c) 2011, Vernon Adams (vern@newtypography.co.uk) with Reserved Font Name 'Monoton'. All rights reserved.
+Pacifico – Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)
+Bangers – Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)
+VT323 – Copyright 2011, The VT323 Project Authors (peter.hull@oikoi.com)
+Rye – Copyright (c) 2012, Sorkin Type Co (eben@eyebytes.com) with Reserved Font Name 'Rye'
+Bungee – Copyright 2023 The Bungee Project Authors (https://github.com/djrrb/Bungee)
+Playfair Display – Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
+Pirata One – Copyright (c) 2012, Rodrigo Fuenzalida (hello@rfuenzalida.com), Nicolas Massi (nmassi@gmail.com), with Reserved Font Name 'Pirata'
+Righteous – Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Righteous"
+
+Unter der Apache License 2.0 (Text: APACHE-2.0.txt): Permanent Marker, Luckiest Guy, Special Elite, Mountains of Christmas (Google Fonts)
 
 Die Dateien sind unveränderte Teilmengen (latin, latin-ext, cyrillic) im WOFF2-Format. yuji-boku-kanji.woff2 enthält nur die Zeichen 配信一二三刃 der Startseite.
 
