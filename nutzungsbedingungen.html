@@ -20,40 +20,53 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <!-- Nutzungsbedingungen (auch für die Twitch-Erweiterung: Versionsdetails → EULA- oder Nutzungsbedingungen-URL).
        Bewusst ohne Skripte und ohne Google Fonts – die Seite selbst lädt nichts von Dritten. -->
-  <style>
-    :root { --bg: #0b0714; --card: #161027; --text: #eef1f7; --muted: #a7b0c2; --line: #2c2244; --accent: #b186ff; color-scheme: dark; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { width: min(100% - 32px, 760px); margin: 0 auto; padding: 40px 0 64px; }
-    a { color: var(--accent); }
-    h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 38px); line-height: 1.15; }
-    h2 { margin: 36px 0 8px; font-size: 21px; line-height: 1.3; }
-    h3 { margin: 20px 0 4px; font-size: 17px; }
-    p, ul { margin: 8px 0; }
-    ul { padding-left: 22px; }
-    li { margin: 4px 0; }
-    .lead { color: var(--muted); }
-    .box { margin: 18px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-    .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
-    small { color: var(--muted); }
-  </style>
+  <meta name="theme-color" content="#0d0b26">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/seo.css">
+  <link rel="stylesheet" href="css/legal.css">
 </head>
 <body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/favicon.svg" width="28" height="28" alt="">StreamHelp</a>
+      <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="cookies.html">Cookies</a><a href="nutzungsbedingungen.html" aria-current="page">Nutzungsbedingungen</a></nav>
+    </div>
+  </header>
   <main>
-    <a class="back" href="./">← Zu StreamHelp</a>
+    <div class="wrap legal legal--toc">
+      <div class="legal-head">
     <h1>Nutzungsbedingungen</h1>
     <p class="lead">StreamHelp ist eine kostenlose Werkzeugkiste für Twitch-Streamer: Webseite mit Content-Ideen und Dashboard, OBS-Overlay, Chat-Bot, Aufnahme-Studio und die Twitch-Erweiterung „StreamHelp“ (Panel, Komponente, Overlay, Twitch-App). Hier steht, was bei der Nutzung gilt.</p>
-
+      </div>
+      <nav class="toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">Inhalt</h2>
+        <ul>
+          <li><a href="#abschnitt-1">1. Geltung</a></li>
+          <li><a href="#abschnitt-2">2. Twitch-Erweiterung – für Zuschauer</a></li>
+          <li><a href="#abschnitt-3">3. Für Streamer und Mods</a></li>
+          <li><a href="#abschnitt-4">4. Für Artists</a></li>
+          <li><a href="#firmen">5. Für Firmen (Sponsoring-Börse)</a></li>
+          <li><a href="#team">6. Freiwillige Mitarbeit im Team</a></li>
+          <li><a href="#abschnitt-7">7. Nicht erlaubt</a></li>
+          <li><a href="#melden">8. Rechtswidrige Inhalte melden</a></li>
+          <li><a href="#abschnitt-9">9. Verfügbarkeit und Änderungen</a></li>
+          <li><a href="#abschnitt-10">10. Haftung</a></li>
+          <li><a href="#abschnitt-11">11. Änderungen dieser Bedingungen</a></li>
+          <li><a href="#abschnitt-12">12. Recht und Kontakt</a></li>
+        </ul>
+      </nav>
+      <article class="legal-text">
     <div class="box">
       <p><b>Anbieter:</b> Yann Niklas Trott, Kirchwerder Hausdeich 56, 21037 Hamburg, Deutschland<br>
         E-Mail: <a href="mailto:spitzefluke@gmail.com">spitzefluke@gmail.com</a> · weitere Angaben im <a href="impressum.html">Impressum</a></p>
       <p><b>Kurz:</b> StreamHelp kostet nichts, zeigt keine Werbung und verkauft keine Daten. Bitte nutze es fair – für alles, was im Stream passiert, gelten zusätzlich die Regeln von Twitch.</p>
     </div>
 
-    <h2>1. Geltung</h2>
+    <h2 id="abschnitt-1">1. Geltung</h2>
     <p>Diese Bedingungen gelten für alle Teile von StreamHelp, die unter <a href="./">streamhelp.de</a> und in der Twitch-Erweiterung „StreamHelp“ angeboten werden. Mit der Nutzung erklärst du dich mit ihnen einverstanden. Daneben gelten immer die <a href="https://www.twitch.tv/p/legal/terms-of-service/" rel="noopener noreferrer">Nutzungsbedingungen</a> und <a href="https://safety.twitch.tv/s/article/Community-Guidelines" rel="noopener noreferrer">Community-Richtlinien</a> von Twitch.</p>
+    <p>Bist du jünger als 16, nutze StreamHelp mit eigenem Konto bitte nur, wenn deine Eltern einverstanden sind. Für die Mitarbeit im Team, das Partner-Programm und Sponsorings musst du mindestens 18 Jahre alt sein.</p>
 
-    <h2>2. Twitch-Erweiterung – für Zuschauer</h2>
+    <h2 id="abschnitt-2">2. Twitch-Erweiterung – für Zuschauer</h2>
     <ul>
       <li>Die Erweiterung ist kostenlos. Wenn der Streamer es anbietet, kannst du einen Sound <b>gegen Bits</b> sofort abspielen, ohne Wartezeit. Den Kauf wickelt Twitch ab; es gelten die Bedingungen von Twitch für Bits. Nach der Bestätigung durch Twitch läuft der Sound einmal im Stream – das ist die ganze Leistung. Fragen zu Abbuchungen klärt Twitch; StreamHelp kann Bits nicht erstatten. Dasselbe gilt für einen <b>Emote-Regen gegen Bits</b>: Er regnet einmal im Stream. Angeboten wird er – wie Sounds und andere Käufe – nur, solange das Overlay des Streamers läuft.</li>
       <li>Einige Sounds kann der Streamer <b>nur für Abonnenten</b> freigeben; Abonnenten können außerdem eine kürzere Wartezeit haben und in der Mitspieler-Warteschlange Vorrang bekommen. Ob du abonniert hast, prüfen wir bei Twitch.</li>
@@ -63,7 +76,7 @@
       <li>Was mit deinen Daten passiert, steht in den <a href="datenschutz.html">Datenschutzhinweisen</a>.</li>
     </ul>
 
-    <h2>3. Für Streamer und Mods</h2>
+    <h2 id="abschnitt-3">3. Für Streamer und Mods</h2>
     <ul>
       <li>Für das Dashboard brauchst du ein Konto. Neue Kanäle schalten wir von Hand frei; es gibt keinen Anspruch auf Freischaltung.</li>
       <li>Du bist für die Inhalte in deinem Kanal verantwortlich: Texte, Bilder, Sounds, Fragen, Chat-Befehle, Bot-Nachrichten und Preise. Lade nur hoch, woran du die Rechte hast, und halte die Regeln von Twitch ein.</li>
@@ -76,7 +89,7 @@
       <li>Freigegebene Mods handeln in deinem Kanal mit den Rechten, die du ihnen gibst. Was sie tun, steht im Protokoll.</li>
     </ul>
 
-    <h2>4. Für Artists</h2>
+    <h2 id="abschnitt-4">4. Für Artists</h2>
     <ul>
       <li>Als freigeschalteter Artist lädst du nur Designs hoch, die du selbst gemacht hast oder an denen du alle nötigen Rechte hast – keine fremden Bilder, Marken, Logos oder Figuren ohne Erlaubnis.</li>
       <li>Mit dem Hochladen erlaubst du allen Streamern auf StreamHelp, das Design kostenlos in ihren Streams, Overlays, Alerts und Sammelkarten zu nutzen. StreamHelp nennt dich dabei mit Namen und Links. Das Urheberrecht bleibt bei dir.</li>
@@ -96,28 +109,57 @@
       <li>Einblendungen werden im Stream immer als „Anzeige“ bzw. „Werbung“ gekennzeichnet. In der Twitch-Erweiterung erscheinen keine Sponsoren.</li>
     </ul>
 
-    <h2>6. Nicht erlaubt</h2>
+    <p>Eine Zusammenarbeit könnt ihr auch formlos über <a href="bewerben.html#firma">bewerben.html</a> anfragen. Die Anfrage ist für beide Seiten unverbindlich; ein Vertrag entsteht erst durch eine eigene Vereinbarung.</p>
+
+    <h2 id="team">6. Freiwillige Mitarbeit im Team</h2>
+    <ul>
+      <li>Über <a href="bewerben.html#team">bewerben.html</a> kannst du dich für die Mitarbeit bewerben, wenn du mindestens 18 Jahre alt bist. Einen Anspruch auf Aufnahme gibt es nicht.</li>
+      <li>Die Mitarbeit ist <b>freiwillig und unbezahlt</b>. Es entsteht kein Arbeits-, Ausbildungs- oder Dienstverhältnis und kein Anspruch auf eine spätere bezahlte Stelle. Bezahlte Stellen schreiben wir getrennt aus.</li>
+      <li>Du entscheidest selbst, ob, wann und wie viel du hilfst. Es gibt keine festen Zeiten, keine Mindeststunden und keine Pflicht, eine Aufgabe zu übernehmen. Aufhören kannst du jederzeit, ohne Frist und ohne Grund; auch wir können die Mitarbeit jederzeit beenden.</li>
+      <li>Was du dabei über Nutzer, Kanäle oder Firmen erfährst, behandelst du vertraulich – auch danach. Zugriff auf persönliche Daten bekommst du nur, wenn eine Aufgabe ihn braucht und du vorher schriftlich zugesagt hast, sie vertraulich zu behandeln.</li>
+      <li>An Texten, Grafiken oder Code, die du für StreamHelp beisteuerst, behältst du das Urheberrecht. Du erlaubst uns, sie im Rahmen von StreamHelp kostenlos und zeitlich unbegrenzt zu nutzen und anzupassen. Steuere nur bei, was du selbst gemacht hast oder weitergeben darfst.</li>
+    </ul>
+
+    <h2 id="abschnitt-7">7. Nicht erlaubt</h2>
     <ul>
       <li>Spam, das Umgehen von Wartezeiten, Bot- oder Spam-Schutz und automatisierte Massenanfragen.</li>
       <li>Angriffe auf StreamHelp, Twitch oder andere Nutzer, das Ausnutzen von Sicherheitslücken (bitte melde sie uns stattdessen) und der Zugriff auf fremde Kanäle oder Daten.</li>
       <li>Rechtswidrige, beleidigende, hetzerische oder sexuelle Inhalte, Belästigung und alles, was gegen die Regeln von Twitch verstößt.</li>
     </ul>
-    <p>Bei Verstößen können wir Inhalte entfernen und Konten oder Kanäle vorübergehend oder dauerhaft sperren.</p>
+    <p>Bei Verstößen können wir Inhalte entfernen und Konten oder Kanäle vorübergehend oder dauerhaft sperren. Dabei berücksichtigen wir, wie schwer und wie häufig der Verstoß ist, ob er absichtlich war und welche Rechte betroffen sind.</p>
 
-    <h2>7. Verfügbarkeit und Änderungen</h2>
+    <h2 id="melden">8. Rechtswidrige Inhalte melden</h2>
+    <ul>
+      <li><b>Melden:</b> Findest du bei StreamHelp einen Inhalt, den du für rechtswidrig hältst, schreib uns an <a href="mailto:spitzefluke@gmail.com?subject=Meldung%20eines%20Inhalts">spitzefluke@gmail.com</a> oder über das <a href="./#nachricht">Kontaktformular</a>. Nenne bitte den genauen Ort (Adresse der Seite oder Kanal), warum der Inhalt rechtswidrig ist, deinen Namen und deine E-Mail-Adresse, und bestätige, dass deine Angaben nach bestem Wissen stimmen. Bei Darstellungen von sexuellem Missbrauch von Kindern kannst du ohne Namen melden.</li>
+      <li><b>Was dann passiert:</b> Wir bestätigen den Eingang, prüfen die Meldung zügig und sagen dir, wie wir entschieden haben und was du dagegen tun kannst. Entscheidungen trifft ein Mensch, kein Programm.</li>
+      <li><b>Wenn dein Inhalt betroffen ist:</b> Entfernen wir etwas von dir oder sperren wir dein Konto oder deinen Kanal, nennen wir dir den Grund, die Regel oder das Gesetz, auf das wir uns stützen, wie lange die Maßnahme gilt und wie du dich wehren kannst.</li>
+      <li><b>Widersprechen:</b> Bist du mit einer Entscheidung nicht einverstanden, antworte auf unsere Nachricht oder schreib uns; wir prüfen sie noch einmal. Der Weg zu den Gerichten steht dir immer offen.</li>
+      <li><b>Kontaktstelle</b> nach Art. 11 und 12 des Gesetzes über digitale Dienste (DSA) für Behörden und Nutzer: <a href="mailto:spitzefluke@gmail.com">spitzefluke@gmail.com</a>, auf Deutsch oder Englisch.</li>
+    </ul>
+    <p>Inhalte im Twitch-Chat, im Stream oder auf Discord meldest du am besten direkt dort.</p>
+
+    <h2 id="abschnitt-9">9. Verfügbarkeit und Änderungen</h2>
     <p>StreamHelp ist ein kostenloses Angebot. Wir bemühen uns um einen zuverlässigen Betrieb, können aber keine ständige Verfügbarkeit zusichern. Funktionen können sich ändern, wegfallen oder vorübergehend abgeschaltet werden – z. B. wenn Twitch seine Schnittstellen ändert.</p>
 
-    <h2>8. Haftung</h2>
+    <h2 id="abschnitt-10">10. Haftung</h2>
     <p>Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit und nach dem Produkthaftungsgesetz. Bei der kostenlosen Nutzung ist die Haftung im Übrigen ausgeschlossen, soweit das Gesetz es zulässt. Bei Leistungen gegen Entgelt (z. B. Vermittlung mit „Abrechnung über StreamHelp“) haften wir bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten – Pflichten, deren Erfüllung den Vertrag erst möglich macht und auf die du vertrauen darfst – begrenzt auf den vorhersehbaren, typischen Schaden; im Übrigen ist die Haftung für leichte Fahrlässigkeit ausgeschlossen. Für Inhalte und Verlosungen der Streamer sind die jeweiligen Streamer verantwortlich.</p>
 
-    <h2>9. Änderungen dieser Bedingungen</h2>
+    <h2 id="abschnitt-11">11. Änderungen dieser Bedingungen</h2>
     <p>Wir können diese Bedingungen anpassen, etwa bei neuen Funktionen oder geänderten Regeln von Twitch. Es gilt die Fassung auf dieser Seite; das Datum unten zeigt den Stand. Über wesentliche Änderungen informieren wir angemeldete Nutzer vorher im Dashboard oder per E-Mail. Für laufende Partnerschaften gelten die Regeln zu Änderungen in den Partner-Bedingungen; laufende Sponsorings ändern wir nur mit Zustimmung von Firma und Streamer.</p>
 
-    <h2>10. Recht und Kontakt</h2>
+    <h2 id="abschnitt-12">12. Recht und Kontakt</h2>
     <p>Es gilt deutsches Recht. Zwingende Verbraucherschutzvorschriften des Landes, in dem du lebst, bleiben unberührt. Fragen, Hinweise und Meldungen bitte an <a href="mailto:spitzefluke@gmail.com">spitzefluke@gmail.com</a> oder über das <a href="./#kontakt">Kontaktformular</a>.</p>
 
-    <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="cookies.html">Cookie-Richtlinie</a></p>
-    <p><small>Stand: November 2026</small></p>
+    <p><small>Stand: 24. Dezember 2026</small></p>
+  
+      </article>
+    </div>
   </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 StreamHelp · Hamburg</span>
+      <nav aria-label="Seiten"><a href="./">Startseite</a><a href="ueber-uns.html">Über uns</a><a href="partner.html">Partner</a><a href="bewerben.html">Bewerben</a><a href="./#kontakt">Kontakt</a></nav>
+    </div>
+  </footer>
 </body>
 </html>

@@ -20,27 +20,20 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <!-- Impressum (§ 5 DDG). Bewusst ohne Skripte – die Seite lädt nichts von Dritten.
        Die Angaben zum Anbieter stehen nur hier und in datenschutz.html („Verantwortlich“). -->
-  <style>
-    :root { --bg: #0b0714; --card: #161027; --text: #eef1f7; --muted: #a7b0c2; --line: #2c2244; --accent: #b186ff; color-scheme: dark; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { width: min(100% - 32px, 760px); margin: 0 auto; padding: 40px 0 64px; }
-    a { color: var(--accent); }
-    h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 38px); line-height: 1.15; }
-    h2 { margin: 36px 0 8px; font-size: 21px; line-height: 1.3; }
-    h3 { margin: 20px 0 4px; font-size: 17px; }
-    p, ul { margin: 8px 0; }
-    ul { padding-left: 22px; }
-    li { margin: 4px 0; }
-    .lead { color: var(--muted); }
-    .box { margin: 18px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-    .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
-    small { color: var(--muted); }
-  </style>
+  <meta name="theme-color" content="#0d0b26">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/seo.css">
+  <link rel="stylesheet" href="css/legal.css">
 </head>
 <body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/favicon.svg" width="28" height="28" alt="">StreamHelp</a>
+      <nav aria-label="Rechtliches"><a href="impressum.html" aria-current="page">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="cookies.html">Cookies</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></nav>
+    </div>
+  </header>
   <main>
-    <a class="back" href="./">← Zu StreamHelp</a>
+    <div class="wrap legal">
     <h1>Impressum</h1>
     <p class="lead">Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</p>
 
@@ -63,13 +56,23 @@
     <p>nach § 18 Abs. 2 Medienstaatsvertrag (MStV): Yann Niklas Trott, Anschrift wie oben.</p>
 
     <h2>Inhalte der Kanäle</h2>
-    <p>StreamHelp ist ein Werkzeug für Twitch-Streamer. Für Inhalte, die Streamer, ihre Mods oder Zuschauer in ihren Kanälen anlegen (Texte, Bilder, Sounds, Chat-Befehle), sind die jeweiligen Streamer verantwortlich. Hinweise auf rechtswidrige Inhalte bitte über den Kontakt oben – wir prüfen sie und entfernen sie, wenn nötig, umgehend.</p>
+    <p>StreamHelp ist ein Werkzeug für Twitch-Streamer. Für Inhalte, die Streamer, ihre Mods oder Zuschauer in ihren Kanälen anlegen (Texte, Bilder, Sounds, Chat-Befehle), sind die jeweiligen Streamer verantwortlich. Hinweise auf rechtswidrige Inhalte bitte über den Kontakt oben. Wir prüfen sie und entfernen sie, wenn nötig, umgehend; wie das abläuft, steht in den <a href="nutzungsbedingungen.html#melden">Nutzungsbedingungen</a>.</p>
+
+    <h2>Kontaktstelle nach dem DSA</h2>
+    <p>Zentrale Kontaktstelle für Behörden und Nutzer nach Art. 11 und 12 der Verordnung (EU) 2022/2065 (Gesetz über digitale Dienste): <a href="mailto:spitzefluke@gmail.com">spitzefluke@gmail.com</a>, auf Deutsch oder Englisch.</p>
 
     <h2>Verbraucherstreitbeilegung</h2>
     <p>Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 
-    <p><a href="datenschutz.html">Datenschutz</a> · <a href="cookies.html">Cookie-Richtlinie</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
-    <p><small>Stand: November 2026</small></p>
+    <p><small>Stand: 24. Dezember 2026</small></p>
+  
+    </div>
   </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 StreamHelp · Hamburg</span>
+      <nav aria-label="Seiten"><a href="./">Startseite</a><a href="ueber-uns.html">Über uns</a><a href="partner.html">Partner</a><a href="bewerben.html">Bewerben</a><a href="./#kontakt">Kontakt</a></nav>
+    </div>
+  </footer>
 </body>
 </html>

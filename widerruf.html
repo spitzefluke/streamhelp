@@ -20,31 +20,20 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <!-- Widerrufsbelehrung nach dem gesetzlichen Muster (Anlage 1 zu Art. 246a § 1 Abs. 2 EGBGB, Dienstleistungen) und Muster-Widerrufsformular (Anlage 2). Gilt erst, wenn Pro buchbar ist. -->
-  <style>
-    :root { --bg: #0b0714; --card: #161027; --text: #eef1f7; --muted: #a7b0c2; --line: #2c2244; --accent: #b186ff; --warn: #ffd36b; color-scheme: dark; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { width: min(100% - 32px, 760px); margin: 0 auto; padding: 40px 0 64px; }
-    a { color: var(--accent); }
-    h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 38px); line-height: 1.15; }
-    h2 { margin: 32px 0 8px; font-size: 20px; line-height: 1.3; }
-    p, ul, ol { margin: 8px 0; }
-    ul, ol { padding-left: 22px; }
-    li { margin: 4px 0; }
-    .lead { color: var(--muted); }
-    .box { margin: 18px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-    .soon { border-color: rgba(255, 211, 107, .45); background: rgba(255, 211, 107, .07); }
-    .soon b { color: var(--warn); }
-    .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
-    small { color: var(--muted); }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-    .form { white-space: normal; }
-    .form li { list-style: "– "; }
-  </style>
+  <meta name="theme-color" content="#0d0b26">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/seo.css">
+  <link rel="stylesheet" href="css/legal.css">
 </head>
 <body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/favicon.svg" width="28" height="28" alt="">StreamHelp</a>
+      <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="cookies.html">Cookies</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></nav>
+    </div>
+  </header>
   <main>
-    <a class="back" href="./">← Zu StreamHelp</a>
+    <div class="wrap legal">
     <p class="box soon" role="note"><b>Gilt nicht mehr:</b> StreamHelp Pro und MAX werden nicht verkauft – StreamHelp ist komplett kostenlos, es gibt keine Verträge zu bezahlen oder zu kündigen. Der Text bleibt nur zur Information stehen. Für das Partner-Programm gelten die <a href="partner.html#bedingungen">Partner-Bedingungen</a>.</p>
     <!-- legal:start (Text geht auch in die Bestellbestätigung per E-Mail: node tools/legal-texts.mjs) -->
     <h1>Widerrufsbelehrung</h1>
@@ -78,6 +67,14 @@
     <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a> · <a href="agb.html">AGB</a> · <a href="widerruf.html">Widerruf</a> · <a href="kuendigen.html">Verträge hier kündigen</a></p>
     <p><small>Stand: November 2026</small></p>
     <!-- legal:end -->
+  
+    </div>
   </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 StreamHelp · Hamburg</span>
+      <nav aria-label="Seiten"><a href="./">Startseite</a><a href="ueber-uns.html">Über uns</a><a href="partner.html">Partner</a><a href="bewerben.html">Bewerben</a><a href="./#kontakt">Kontakt</a></nav>
+    </div>
+  </footer>
 </body>
 </html>

@@ -2,14 +2,14 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6Q8Xr+/0r5sGCAR28z0jgihNFIm0AXIoL7H8mmR9TPw=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TDyS8rOh+BjRIxYICSczksIck7cjwjKQI+Wibxl7ip8=' 'sha256-FarxjYIIh4E3ylcdCAqwtXf8/IXiRGS+RZot+NP4rCs='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="same-origin">
   <script src="js/a11y.js?v=2e8e03ec6d"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>StreamHelp Partner · StreamHelp</title>
   <meta name="description" content="StreamHelp ist komplett kostenlos. Als StreamHelp-Partner bekommst du eine feste Monatsprämie und Preise für Verlosungen in deiner Community – Game-Preise, Gutscheine und Spenden für soziale Projekte.">
   <link rel="canonical" href="https://streamhelp.de/partner.html">
-  <meta name="theme-color" content="#0b0714">
+  <meta name="theme-color" content="#0d0b26">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="StreamHelp">
   <meta property="og:locale" content="de_DE">
@@ -24,7 +24,8 @@
   <link rel="stylesheet" href="css/phosphor.css?v=22df15b4b6">
   <link rel="stylesheet" href="css/profile.css?v=473cb2f696">
   <link rel="stylesheet" href="css/consent.css?v=942aa7d09e">
-  <link rel="stylesheet" href="css/pro.css?v=3501dc4dbc">
+  <link rel="stylesheet" href="css/pro.css?v=8911388b4f">
+  <link rel="stylesheet" href="css/brand.css?v=e67b1d4439">
   <!-- Kostenlos & Partner-Programm (js/partner-page.js, Daten aus partner_public(), Migration …_partner.sql) -->
   <!-- versions:start (node tools/stamp-versions.mjs) -->
   <script type="importmap">{
@@ -34,15 +35,16 @@
       "./js/admin-konto.js": "./js/admin-konto.js?v=a71df7e5f8",
       "./js/admin-partner.js": "./js/admin-partner.js?v=3e1126986d",
       "./js/admin-projects.js": "./js/admin-projects.js?v=1570c14f8c",
-      "./js/admin.js": "./js/admin.js?v=5d948dfd7d",
+      "./js/admin.js": "./js/admin.js?v=8020aac2a8",
       "./js/affiliate.js": "./js/affiliate.js?v=6a2436ccda",
       "./js/alert-designer.js": "./js/alert-designer.js?v=4e2dfd6a25",
       "./js/alerts.js": "./js/alerts.js?v=b5f3edb53d",
-      "./js/api.js": "./js/api.js?v=e0f9c3138d",
+      "./js/api.js": "./js/api.js?v=17abf54fba",
       "./js/app.js": "./js/app.js?v=5cbbf68fd5",
       "./js/areas.js": "./js/areas.js?v=d87a8d457b",
       "./js/artist-files.js": "./js/artist-files.js?v=5ca31ade50",
       "./js/avatar.js": "./js/avatar.js?v=de10331729",
+      "./js/bewerben.js": "./js/bewerben.js?v=13a863f61d",
       "./js/bingo.js": "./js/bingo.js?v=1b500b0cd6",
       "./js/bot-move.js": "./js/bot-move.js?v=14ca6960bd",
       "./js/bot-plus.js": "./js/bot-plus.js?v=b3edbd7998",
@@ -118,16 +120,16 @@
       "./js/gif-encode.js": "./js/gif-encode.js?v=129bc2a120",
       "./js/giveaway-wheel.js": "./js/giveaway-wheel.js?v=f529ca761a",
       "./js/help.js": "./js/help.js?v=1c034e1857",
-      "./js/i18n-en.js": "./js/i18n-en.js?v=ed156e0b56",
-      "./js/i18n-es.js": "./js/i18n-es.js?v=c0236b9e56",
-      "./js/i18n-fr.js": "./js/i18n-fr.js?v=eedb5c071b",
-      "./js/i18n-it.js": "./js/i18n-it.js?v=cd1c6a41de",
-      "./js/i18n-keys.js": "./js/i18n-keys.js?v=9e05bec2e4",
-      "./js/i18n-nl.js": "./js/i18n-nl.js?v=de89c7f0df",
-      "./js/i18n-pl.js": "./js/i18n-pl.js?v=20157e8cc7",
-      "./js/i18n-pt.js": "./js/i18n-pt.js?v=f152717c9e",
-      "./js/i18n-ru.js": "./js/i18n-ru.js?v=2e015f353f",
-      "./js/i18n-tr.js": "./js/i18n-tr.js?v=73938a03ab",
+      "./js/i18n-en.js": "./js/i18n-en.js?v=7174464388",
+      "./js/i18n-es.js": "./js/i18n-es.js?v=9582f73461",
+      "./js/i18n-fr.js": "./js/i18n-fr.js?v=1532967db1",
+      "./js/i18n-it.js": "./js/i18n-it.js?v=efdfd9bb41",
+      "./js/i18n-keys.js": "./js/i18n-keys.js?v=0ba367d2f0",
+      "./js/i18n-nl.js": "./js/i18n-nl.js?v=b717263930",
+      "./js/i18n-pl.js": "./js/i18n-pl.js?v=3317e57f2c",
+      "./js/i18n-pt.js": "./js/i18n-pt.js?v=70ad07cf97",
+      "./js/i18n-ru.js": "./js/i18n-ru.js?v=61c1228ae1",
+      "./js/i18n-tr.js": "./js/i18n-tr.js?v=1c8ef76314",
       "./js/i18n.js": "./js/i18n.js?v=e68bc5acab",
       "./js/intro.js": "./js/intro.js?v=1cb62d72a2",
       "./js/kuendigen.js": "./js/kuendigen.js?v=9478ee88ee",
@@ -189,7 +191,7 @@
       "./js/youtube-chat.js": "./js/youtube-chat.js?v=bf81b00d4e",
       "./js/youtube-connect.js": "./js/youtube-connect.js?v=dee2b757f5",
       "./js/vendor/three-console.min.js": "./js/vendor/three-console.min.js?v=fdeadfdf0e",
-      "./js/vendor/yami-landing.js": "./js/vendor/yami-landing.js?v=34608b5ac4"
+      "./js/vendor/yami-landing.js": "./js/vendor/yami-landing.js?v=28d9df6dd2"
     }
   }</script>
   <script type="module">import './js/partner-page.js';</script>
@@ -199,8 +201,8 @@
   <div class="pp-glow" aria-hidden="true"></div>
   <main class="pp pr pa" id="pa">
     <header class="pp-top">
-      <a class="pp-brand" href="./"><img src="assets/favicon.svg" alt="" width="26" height="26"><span>Stream<b>help</b></span></a>
-      <a class="pp-btn pp-btn--ghost" href="./"><i class="ph ph-arrow-left" aria-hidden="true"></i>Zur Startseite</a>
+      <a class="pp-brand" href="./"><img src="assets/favicon.svg" alt="" width="26" height="26"><span>Stream<b>Help</b></span></a>
+      <nav class="pp-nav" aria-label="Seiten"><a href="ueber-uns.html">Über uns</a><a href="partner.html" aria-current="page">Partner</a><a href="sponsoring.html">Sponsoring</a><a href="bewerben.html">Bewerben</a><a href="./#kontakt">Kontakt</a></nav>
     </header>
 
     <section class="pr-intro">

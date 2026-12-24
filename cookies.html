@@ -21,56 +21,45 @@
   <!-- Cookie-Richtlinie. Bewusst ohne Skripte wie Impressum und Datenschutz; das Cookie-Fenster selbst steht in
        js/consent.js, „Cookie-Einstellungen“ unten auf der Startseite (./#cookies) öffnet es wieder.
        Neue Speicher-Einträge oder Dienste hier nachtragen. -->
-  <style>
-    :root { --bg: #0b0714; --card: #161027; --text: #eef1f7; --muted: #a7b0c2; --line: #2c2244; --accent: #b186ff; --ok: #9ff0c3; color-scheme: dark; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { width: min(100% - 32px, 820px); margin: 0 auto; padding: 40px 0 64px; }
-    a { color: var(--accent); }
-    h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 38px); line-height: 1.15; }
-    h2 { margin: 36px 0 8px; font-size: 21px; line-height: 1.3; }
-    p, ul { margin: 8px 0; }
-    ul { padding-left: 22px; }
-    li { margin: 4px 0; }
-    code { font-size: .9em; overflow-wrap: anywhere; }
-    .lead { color: var(--muted); }
-    .box { margin: 18px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-    .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
-    .tag { display: inline-block; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); font-size: 13px; font-weight: 600; }
-    .tag--ok { border-color: rgba(159, 240, 195, .45); color: var(--ok); }
-    .tag--ask { border-color: rgba(255, 211, 107, .5); color: #ffd36b; }
-    .table { margin: 12px 0; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; }
-    table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-    th, td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
-    th { background: var(--card); font-weight: 600; }
-    tr:last-child td { border-bottom: 0; }
-    td:first-child { min-width: 170px; }
-    small { color: var(--muted); }
-    @media (max-width: 640px) {
-      table, tbody, tr, td { display: block; }
-      thead { display: none; }
-      tr { padding: 10px 12px; border-bottom: 1px solid var(--line); }
-      tr:last-child { border-bottom: 0; }
-      td { padding: 2px 0; border: 0; }
-      td:first-child { min-width: 0; font-weight: 600; }
-    }
-  </style>
+  <meta name="theme-color" content="#0d0b26">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/seo.css">
+  <link rel="stylesheet" href="css/legal.css">
 </head>
 <body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/favicon.svg" width="28" height="28" alt="">StreamHelp</a>
+      <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="cookies.html" aria-current="page">Cookies</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></nav>
+    </div>
+  </header>
   <main>
-    <a class="back" href="./">← Zu StreamHelp</a>
+    <div class="wrap legal legal--toc">
+      <div class="legal-head">
     <h1>Cookie-Richtlinie</h1>
     <p class="lead">Welche Cookies und welchen Speicher im Browser StreamHelp nutzt, wofür, wie lange – und wie du deine Auswahl änderst.</p>
-
+      </div>
+      <nav class="toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">Inhalt</h2>
+        <ul>
+          <li><a href="#abschnitt-1">1. Cookies und Speicher – was ist das?</a></li>
+          <li><a href="#abschnitt-2">2. Notwendig</a></li>
+          <li><a href="#abschnitt-3">3. Externe Medien</a></li>
+          <li><a href="#abschnitt-4">4. Was wir nicht nutzen</a></li>
+          <li><a href="#abschnitt-5">5. Twitch, Discord und andere Seiten</a></li>
+          <li><a href="#abschnitt-6">6. Kontakt</a></li>
+        </ul>
+      </nav>
+      <article class="legal-text">
     <div class="box">
       <p><b>Kurz:</b> StreamHelp setzt <b>keine</b> Werbe-, Analyse- oder Tracking-Cookies und bindet keine Tracking-Dienste ein. Im Browser gespeichert wird nur, was die Seite zum Funktionieren braucht – die Anmeldung und deine Einstellungen. Fragen müssen wir nur bei einer Sache: dem <b>YouTube-Player für Song-Wünsche</b> im Dashboard. Er lädt erst, wenn du zustimmst.</p>
       <p><b>Auswahl ändern:</b> unten auf der Startseite <a href="./#cookies">„Cookie-Einstellungen“</a> – oder die Website-Daten für diese Seite in deinem Browser löschen (dann fragt das Cookie-Fenster neu).</p>
     </div>
 
-    <h2>1. Cookies und Speicher – was ist das?</h2>
+    <h2 id="abschnitt-1">1. Cookies und Speicher – was ist das?</h2>
     <p>Cookies sind kleine Textdateien, die eine Webseite in deinem Browser ablegt. Ähnlich funktionieren <b>localStorage</b>, <b>sessionStorage</b> und <b>IndexedDB</b> (Speicher im Browser) sowie der <b>Cache</b> eines Service Workers. StreamHelp selbst setzt keine klassischen Cookies, sondern nutzt diese Speicher. Für sie gelten dieselben Regeln (§ 25 TDDDG), deshalb führen wir sie hier alle auf.</p>
 
-    <h2>2. Notwendig <span class="tag tag--ok">immer an</span></h2>
+    <h2 id="abschnitt-2">2. Notwendig <span class="tag tag--ok">immer an</span></h2>
     <p>Ohne diese Einträge funktioniert die Seite nicht oder vergisst deine Einstellungen. Sie sind ohne Einwilligung erlaubt (§ 25 Abs. 2 Nr. 2 TDDDG), bleiben in deinem Browser und werden nicht für Werbung oder Statistik genutzt.</p>
     <div class="table">
       <table>
@@ -80,22 +69,28 @@
           <tr><td><code>sh_consent</code></td><td>Deine Auswahl im Cookie-Fenster (nur „Externe Medien“ ja/nein und wann).</td><td>localStorage · bis du sie änderst</td></tr>
           <tr><td><code>sh_lang</code></td><td>Gewählte Sprache von Startseite und Anmeldung.</td><td>localStorage · dauerhaft</td></tr>
           <tr><td><code>sh_a11y</code></td><td>Deine Bedienungshilfen (Schriftgröße, Kontrast, Animationen aus …), nur wenn du dort etwas einstellst.</td><td>localStorage · bis du sie zurücksetzt</td></tr>
+          <tr><td><code>sh_last_login</code></td><td>Womit du dich zuletzt angemeldet hast (Twitch oder E-Mail), damit die Anmeldeseite es markiert.</td><td>localStorage · dauerhaft</td></tr>
           <tr><td><code>sh_channel</code></td><td>Welchen Kanal du zuletzt geöffnet hast.</td><td>localStorage · dauerhaft</td></tr>
           <tr><td><code>sh_ref</code></td><td>Kanal aus einem Einladungs-Link (<code>?ref=…</code>, „Freunde werben“).</td><td>localStorage · 30 Tage</td></tr>
-          <tr><td><code>sh_view</code>, <code>sh_sidebar</code>, <code>sh_ideas_view</code>, <code>sh_look</code>, <code>sh_lib_favs_v1</code>, <code>sh_obs_cols</code>, <code>sh_obs_guide_seen</code>, <code>sh_obs_setup_seen</code>, <code>sh_rec_settings</code></td><td>Ansicht und Einstellungen im Dashboard: Darstellung, Seitenleiste, Raster oder Liste, Favoriten, OBS-Fenster, gesehene Anleitungen, Aufnahme-Studio.</td><td>localStorage · dauerhaft</td></tr>
+          <tr><td><code>sh_view</code>, <code>sh_sidebar</code>, <code>sh_look</code>, <code>sh_nav_…</code>, <code>sh_adv_…</code>, <code>sh_money_tab</code></td><td>Ansicht im Dashboard: Darstellung, Seitenleiste mit angehefteten und ausgeblendeten Punkten, aufgeklappte Bereiche.</td><td>localStorage · dauerhaft</td></tr>
+          <tr><td><code>sh_ideas_…</code>, <code>sh_favs_…</code>, <code>sh_lib_favs_v1</code>, <code>sh_game_…</code>, <code>sh_mods_game</code></td><td>Content-Ideen und Design-Bibliothek: Raster oder Liste, Favoriten, gewähltes Spiel.</td><td>localStorage · dauerhaft</td></tr>
+          <tr><td><code>sh_obs_…</code>, <code>sh_rec_settings</code></td><td>Einstellungen des OBS-Fensters und des Aufnahme-Studios.</td><td>localStorage · dauerhaft</td></tr>
+          <tr><td><code>sh_intro_…</code>, <code>sh_tour_…</code>, <code>sh_start_…</code>, <code>sh_botmove_done_…</code>, <code>sh_notice_closed</code>, <code>sh_charity_seen</code></td><td>Welche Einführungen, Anleitungen und Hinweise du schon gesehen oder geschlossen hast.</td><td>localStorage · dauerhaft</td></tr>
+          <tr><td><code>sh_emote_last</code> und deine Emotes</td><td>Emote-Editor: deine Entwürfe und welcher zuletzt offen war. Sie bleiben auf deinem Gerät.</td><td>localStorage und IndexedDB · bis du sie löschst</td></tr>
+          <tr><td><code>sh_console_…</code>, <code>zd_console_…</code></td><td>StreamHelp Console: Einstellungen und Verbindung zu OBS oder Streamer.bot auf deinem PC.</td><td>localStorage · bis du sie löschst</td></tr>
           <tr><td><code>zd_song_player</code>, <code>zd_prank_listen</code>, <code>zd_tts_played</code></td><td>Ob Song-Wünsche und Sounds in diesem Fenster abgespielt werden, Lautstärke, bereits vorgelesene Nachrichten.</td><td>localStorage · dauerhaft</td></tr>
           <tr><td><code>sh_listen_sink</code>, <code>sh_listen_sink_name</code>, <code>sh_listen_boost</code></td><td>„Alerts mithören“: gewähltes Ausgabegerät (z. B. Bluetooth-Lautsprecher) und Lautstärke.</td><td>localStorage · dauerhaft</td></tr>
           <tr><td><code>zd_obs_ws</code> und Schlüssel <code>aes-key</code></td><td>Verbindung zu OBS auf deinem PC. Das Passwort liegt verschlüsselt nur in deinem Browser und wird nie an uns geschickt.</td><td>localStorage und IndexedDB · bis du es löschst</td></tr>
           <tr><td><code>zd_…</code> im Demo-Modus</td><td>Ohne eingerichtete Datenbank liegen alle Demo-Daten nur in deinem Browser.</td><td>localStorage · bis du sie löschst</td></tr>
-          <tr><td>Kurzzeit-Einträge</td><td>Zwischenstände beim Anmelden mit Twitch oder beim Verbinden des Chat-Bots, damit du danach an der richtigen Stelle landest.</td><td>sessionStorage · bis der Tab geschlossen wird</td></tr>
-          <tr><td><code>streamhelp-v1</code></td><td>Als Handy-App installiert: eine Kopie der Startseite für den Fall ohne Netz (Service Worker).</td><td>Cache · bis zur nächsten Version</td></tr>
+          <tr><td>Kurzzeit-Einträge</td><td>Zwischenstände, z. B. beim Anmelden mit Twitch oder beim Verbinden des Chat-Bots (<code>zd_twitch_flow</code>, <code>zd_bot_flow</code>, <code>sh_wants_streamer</code>, <code>sh_connect_asked</code>), damit du danach an der richtigen Stelle landest. <code>sh_return</code> merkt sich, von welcher Seite du kamst.</td><td>sessionStorage · bis der Tab geschlossen wird; <code>sh_return</code>: localStorage, bis du zurück bist</td></tr>
+          <tr><td><code>streamhelp-v2</code></td><td>Als Handy-App installiert: eine Kopie der Startseite für den Fall ohne Netz (Service Worker).</td><td>Cache · bis zur nächsten Version</td></tr>
           <tr><td>OBS-Overlay</td><td>Das Overlay in der OBS-Browserquelle merkt sich seine Einstellungen (z. B. <code>zd_overlay_config</code>) im Speicher von OBS auf deinem PC.</td><td>localStorage von OBS · dauerhaft</td></tr>
           <tr><td>Bot-Schutz (Cloudflare Turnstile)</td><td>Nur wenn eingerichtet: prüft beim Anmelden und Registrieren, dass ein Mensch das Formular abschickt. Anbieter: Cloudflare, Inc. – <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer" target="_blank">Datenschutz bei Cloudflare</a>.</td><td>nur auf der Anmeldeseite</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h2>3. Externe Medien <span class="tag tag--ask">nur mit Einwilligung</span></h2>
+    <h2 id="abschnitt-3">3. Externe Medien <span class="tag tag--ask">nur mit Einwilligung</span></h2>
     <div class="table">
       <table>
         <thead><tr><th>Dienst</th><th>Zweck</th><th>Was dabei passiert</th></tr></thead>
@@ -106,21 +101,29 @@
     </div>
     <p>Ohne Einwilligung zeigt das Dashboard statt des Players nur einen Platzhalter mit „YouTube erlauben“. Rechtsgrundlage der Einwilligung: § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO. Du kannst sie jederzeit mit Wirkung für die Zukunft widerrufen (<a href="./#cookies">Cookie-Einstellungen</a>).</p>
 
-    <h2>4. Was wir nicht nutzen</h2>
+    <h2 id="abschnitt-4">4. Was wir nicht nutzen</h2>
     <ul>
       <li>Keine Werbe- oder Analyse-Cookies, kein Google Analytics, kein Facebook-Pixel, keine Reichweitenmessung.</li>
       <li>Keine Schriften von Google Fonts – alle Schriftarten liefert StreamHelp selbst aus.</li>
       <li>Keine Cookies von Dritten auf der Startseite, den Profil-Seiten und den Rechtstexten. Kanalbilder von Twitch laden wir über unseren eigenen Server – dein Browser verbindet sich dafür nicht mit Twitch.</li>
     </ul>
 
-    <h2>5. Twitch, Discord und andere Seiten</h2>
+    <h2 id="abschnitt-5">5. Twitch, Discord und andere Seiten</h2>
     <p>Die <b>Twitch-Erweiterung</b> (Panel, Komponente, Overlay) läuft bei Twitch: StreamHelp speichert dort nichts in deinem Browser; für Twitch gelten dessen eigene Regeln. Folgst du einem Link zu Twitch, Discord, YouTube oder Ko-fi oder meldest dich dort an, gelten die Cookie-Regeln dieser Seiten.</p>
 
-    <h2>6. Kontakt</h2>
+    <h2 id="abschnitt-6">6. Kontakt</h2>
     <p>Fragen zu Cookies und Datenschutz beantworten wir gern – über das <a href="./#nachricht">Kontaktformular</a> oder die Angaben in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 
-    <p><a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
-    <p><small>Stand: November 2026</small></p>
+    <p><small>Stand: 24. Dezember 2026</small></p>
+  
+      </article>
+    </div>
   </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 StreamHelp · Hamburg</span>
+      <nav aria-label="Seiten"><a href="./">Startseite</a><a href="ueber-uns.html">Über uns</a><a href="partner.html">Partner</a><a href="bewerben.html">Bewerben</a><a href="./#kontakt">Kontakt</a></nav>
+    </div>
+  </footer>
 </body>
 </html>

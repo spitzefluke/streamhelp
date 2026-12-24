@@ -20,40 +20,51 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <!-- Datenschutzhinweise (auch für die Twitch-Erweiterung: Versionsdetails → Datenschutzrichtlinie-URL).
        Bewusst ohne Skripte und ohne Google Fonts – die Seite selbst lädt nichts von Dritten. -->
-  <style>
-    :root { --bg: #0b0714; --card: #161027; --text: #eef1f7; --muted: #a7b0c2; --line: #2c2244; --accent: #b186ff; color-scheme: dark; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { width: min(100% - 32px, 760px); margin: 0 auto; padding: 40px 0 64px; }
-    a { color: var(--accent); }
-    h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 38px); line-height: 1.15; }
-    h2 { margin: 36px 0 8px; font-size: 21px; line-height: 1.3; }
-    h3 { margin: 20px 0 4px; font-size: 17px; }
-    p, ul { margin: 8px 0; }
-    ul { padding-left: 22px; }
-    li { margin: 4px 0; }
-    .lead { color: var(--muted); }
-    .box { margin: 18px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-    .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
-    small { color: var(--muted); }
-  </style>
+  <meta name="theme-color" content="#0d0b26">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/seo.css">
+  <link rel="stylesheet" href="css/legal.css">
 </head>
 <body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/favicon.svg" width="28" height="28" alt="">StreamHelp</a>
+      <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html" aria-current="page">Datenschutz</a><a href="cookies.html">Cookies</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></nav>
+    </div>
+  </header>
   <main>
-    <a class="back" href="./">← Zu StreamHelp</a>
+    <div class="wrap legal legal--toc">
+      <div class="legal-head">
     <h1>Datenschutz bei StreamHelp</h1>
     <p class="lead">StreamHelp ist eine Werkzeugkiste für Twitch-Streamer: Webseite mit Content-Ideen, OBS-Overlay, Chat-Bot, Aufnahme-Studio und ein Panel unter dem Stream. Hier steht, welche Daten dabei anfallen, wofür, und welche Rechte du hast.</p>
-
+      </div>
+      <nav class="toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">Inhalt</h2>
+        <ul>
+          <li><a href="#abschnitt-1">1. Twitch-Erweiterung (Panel, Komponente, Overlay, Twitch-App)</a></li>
+          <li><a href="#abschnitt-2">2. Webseite und Konto</a></li>
+          <li><a href="#abschnitt-3">3. Chat-Bot und OBS-Overlay</a></li>
+          <li><a href="#abschnitt-4">4. Aufnahme-Studio</a></li>
+          <li><a href="#partner">5. Partner-Programm</a></li>
+          <li><a href="#pad">6. StreamHelp Pad</a></li>
+          <li><a href="#kontakt">7. Kontaktformular und KI-Hilfe</a></li>
+          <li><a href="#bewerbung">8. Bewerbungen von Firmen und fürs Team</a></li>
+          <li><a href="#speicherdauer">9. Wie lange wir Daten speichern</a></li>
+          <li><a href="#empfaenger">10. Empfänger</a></li>
+          <li><a href="#rechte">11. Deine Rechte</a></li>
+        </ul>
+      </nav>
+      <article class="legal-text">
     <div class="box">
       <p><b>Verantwortlich</b> (Art. 4 Nr. 7 DSGVO):<br>
         Yann Niklas Trott, Kirchwerder Hausdeich 56, 21037 Hamburg, Deutschland<br>
         E-Mail: <a href="mailto:spitzefluke@gmail.com">spitzefluke@gmail.com</a> · weitere Angaben im <a href="impressum.html">Impressum</a></p>
       <p>Kontakt für alle Datenschutzfragen und Löschwünsche: per E-Mail oder über das
         <a href="./#kontakt">Kontaktformular</a> (Thema „Datenschutz“).</p>
-      <p><b>Kurz:</b> Wir verkaufen keine Daten, zeigen keine Werbung und setzen keine Tracker ein. StreamHelp ist kostenlos; Zahlungsdaten verarbeiten wir nicht. Was im Browser gespeichert wird, steht in der <a href="cookies.html">Cookie-Richtlinie</a>; um Erlaubnis fragt das Cookie-Fenster nur für den YouTube-Player der Song-Wünsche.</p>
+      <p><b>Kurz:</b> Wir verkaufen keine Daten, zeigen keine Werbung und setzen keine Tracker ein. StreamHelp ist kostenlos; für die Nutzung verarbeiten wir keine Zahlungsdaten. Was im Browser gespeichert wird, steht in der <a href="cookies.html">Cookie-Richtlinie</a>; um Erlaubnis fragt das Cookie-Fenster nur für den YouTube-Player der Song-Wünsche.</p>
     </div>
 
-    <h2>1. Twitch-Erweiterung (Panel, Komponente, Overlay, Twitch-App)</h2>
+    <h2 id="abschnitt-1">1. Twitch-Erweiterung (Panel, Komponente, Overlay, Twitch-App)</h2>
     <p>Die Erweiterung zeigt das aktuelle Game des Streamers, passende Content-Ideen und Termine – unter dem Stream (Panel), auf dem Video (Komponente, Overlay) oder in der Twitch-App auf dem Handy. In der App gelten dieselben Regeln wie im Browser; zusätzliche Daten über dein Gerät erheben wir nicht. Auf Wunsch kannst du darüber bei einer Umfrage abstimmen, das Haustier des Kanals füttern, bei einer Verlosung mitmachen, dich in die Mitspieler-Warteschlange stellen oder einen Sound im Stream abspielen. Welche Bereiche zu sehen sind, stellt der Streamer ein; diese Einstellungen speichert Twitch (Konfigurationsdienst der Erweiterung), sie enthalten keine Daten über Zuschauer.</p>
     <h3>Ohne Mitmachen</h3>
     <ul>
@@ -76,7 +87,7 @@
       <li>Die Freigabe kannst du bei Twitch unter Einstellungen → Verbindungen → Erweiterungen wieder entziehen.</li>
     </ul>
 
-    <h2>2. Webseite und Konto</h2>
+    <h2 id="abschnitt-2">2. Webseite und Konto</h2>
     <ul>
       <li><b>Hosting:</b> Die Seite (streamhelp.de) liegt bei GitHub Pages (GitHub Inc., USA; EU-US Data Privacy Framework). GitHub verarbeitet beim Aufruf technisch nötige Daten wie die IP-Adresse.</li>
       <li><b>Konto:</b> Wenn du dich anmeldest (E-Mail oder Twitch), speichern wir E-Mail-Adresse bzw. Twitch-Kennung und deinen Benutzernamen. Datenbank, Anmeldung und Server-Funktionen laufen über Supabase (Supabase Pte. Ltd., Singapur) mit Speicherort in Frankfurt am Main (EU); Supabase verarbeitet die Daten in unserem Auftrag (Auftragsverarbeitung nach Art. 28 DSGVO). Soweit Supabase oder seine Unterauftragnehmer von außerhalb der EU auf die Daten zugreifen (etwa für Betrieb und Support), ist das durch die EU-Standardvertragsklauseln abgesichert (Art. 46 Abs. 2 lit. c DSGVO).</li>
@@ -89,13 +100,14 @@
       <li><b>Im Browser gespeichert:</b> Einstellungen wie Sprache, Ansicht, Seitenleiste oder Kachel-Favoriten (localStorage). Das OBS-WebSocket-Passwort liegt verschlüsselt nur in deinem Browser (IndexedDB) und wird nie an uns geschickt. Bei „Alerts mithören“ merkt sich der Browser das gewählte Ausgabegerät und die Lautstärke; fragt er dafür nach dem Mikrofon, dient das nur dazu, die Gerätenamen anzuzeigen – es wird nichts aufgenommen oder gesendet. Als Handy-App installiert, hält der Browser eine Kopie der Seite für den Fall ohne Netz vor. Keine Werbe- oder Analyse-Cookies.</li>
       <li><b>Schriften:</b> Alle Schriftarten liefert StreamHelp selbst aus – es wird nichts von Google Fonts oder anderen Schrift-Diensten geladen.</li>
       <li id="cookies"><b>Cookies und Speicher im Browser:</b> StreamHelp setzt keine Werbe-, Analyse- oder Tracking-Cookies und bindet keine Tracking-Dienste ein. Im Browser gespeichert wird, was für die Funktion nötig ist: die Anmeldung (Sitzung) und die oben genannten Einstellungen – nach § 25 Abs. 2 Nr. 2 TDDDG ohne Einwilligung. Einwilligung brauchen wir nur für <b>externe Medien</b>: den YouTube-Player der Song-Wünsche (siehe Chat-Bot). Beim ersten Besuch fragt dafür ein Cookie-Fenster; deine Wahl merkt sich der Browser (<code>sh_consent</code>), ändern oder widerrufen kannst du sie jederzeit unter „Cookie-Einstellungen“ unten auf der Startseite. Rechtsgrundlage: § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO. Die vollständige Liste steht in der <a href="cookies.html">Cookie-Richtlinie</a>. Löschen kannst du alles jederzeit über die Website-Daten deines Browsers.</li>
-      <li id="mails"><b>E-Mails von StreamHelp:</b> Wir schicken dir automatisch Mails zu deinem Konto und zu dem, was du bei StreamHelp machst: Sicherheits-Hinweise (Zwei-Faktor-Anmeldung ein/aus, Passwort oder E-Mail geändert, Anmeldung auf einem neuen Gerät, geänderte Mod-Rechte) und – je nach Teilnahme – Mails zum Partner-Programm und zur Sponsoring-Börse. Unter „Konto &amp; Sicherheit“ im Dashboard stellst du ein, welche davon du bekommst; Sicherheits-Hinweise lassen sich nicht abschalten (sie schützen dein Konto). Werbung verschicken wir nicht. Die Mails gehen über Brevo (Sendinblue SAS, Frankreich; Server in der EU) als Auftragsverarbeiter (Art. 28 DSGVO) raus, als reiner Text ohne Öffnungs- oder Klick-Tracking. Bis zum Versand liegt eine Mail in einer Warteschlange bei Supabase; verschickte Mails löschen wir dort nach 90 Tagen. Rechtsgrundlage: Bereitstellung des Dienstes (Art. 6 Abs. 1 lit. b DSGVO) und berechtigtes Interesse an der Sicherheit deines Kontos (lit. f).</li>
+      <li id="mails"><b>E-Mails von StreamHelp:</b> Wir schicken dir automatisch Mails zu deinem Konto und zu dem, was du bei StreamHelp machst: Sicherheits-Hinweise (Zwei-Faktor-Anmeldung ein/aus, Passwort oder E-Mail geändert, Anmeldung auf einem neuen Gerät, geänderte Mod-Rechte) und – je nach Teilnahme – Mails zum Partner-Programm und zur Sponsoring-Börse. Unter „Konto &amp; Sicherheit“ im Dashboard stellst du ein, welche davon du bekommst; Sicherheits-Hinweise lassen sich nicht abschalten (sie schützen dein Konto). Werbung verschicken wir nicht. Die Mails gehen über Brevo (Brevo SAS, früher Sendinblue, 17 rue Salneuve, 75017 Paris, Frankreich; Server in der EU) als Auftragsverarbeiter (Art. 28 DSGVO) raus, als reiner Text ohne Öffnungs- oder Klick-Tracking. Bis zum Versand liegt eine Mail in einer Warteschlange bei Supabase; verschickte Mails löschen wir dort nach 90 Tagen. Rechtsgrundlage: Bereitstellung des Dienstes (Art. 6 Abs. 1 lit. b DSGVO) und berechtigtes Interesse an der Sicherheit deines Kontos (lit. f).</li>
       <li id="sicherheit"><b>Sicherheitsprotokoll:</b> Um dich vor fremden Zugriffen zu warnen, speichern wir zu deinem Konto, wann du dich angemeldet hast (Browser und Betriebssystem aus der Browser-Kennung sowie die IP-Adresse), wann sich Zwei-Faktor-Anmeldung, Passwort oder E-Mail-Adresse geändert haben und welche Geräte schon bekannt sind (als nicht umkehrbarer Hash der Browser-Kennung). Das Protokoll siehst nur du unter „Konto &amp; Sicherheit“; wir löschen Einträge nach einem Jahr. Wählst du ein neues Passwort, prüfen wir, ob es in bekannten Datenlecks vorkommt: Dein Browser schickt uns dafür nur die ersten 5 Zeichen eines Prüfwerts (SHA-1), unser Server fragt damit den Dienst „Have I Been Pwned“. Weder wir noch der Dienst erfahren dabei das Passwort, und der Dienst sieht deine IP-Adresse nicht. Rechtsgrundlage: berechtigtes Interesse an der Sicherheit deines Kontos (Art. 6 Abs. 1 lit. f DSGVO).</li>
+      <li><b>Spendenaktion:</b> Den Stand der Spendenaktion auf der Startseite fragt unser Server bei betterplace (gut.org gemeinnützige AG, Berlin) ab; dein Browser verbindet sich dafür nicht mit betterplace. Erst wenn du auf „Jetzt spenden“ klickst, öffnet sich die Seite von betterplace bzw. der Deutschen Kinderkrebsstiftung – dort gilt deren Datenschutzerklärung. Wer wie viel spendet, erfahren und speichern wir nicht.</li>
       <li><b>Konto löschen:</b> Unter „Konto &amp; Sicherheit“ löschst du dein Konto selbst. Hängt ein Streamer-Kanal daran, schickst du uns dort einen Löschwunsch; wir erledigen ihn innerhalb eines Monats.</li>
       <li>Rechtsgrundlage: Bereitstellung des Dienstes (Art. 6 Abs. 1 lit. b DSGVO) und berechtigtes Interesse an einem sicheren Betrieb (lit. f).</li>
     </ul>
 
-    <h2>3. Chat-Bot und OBS-Overlay</h2>
+    <h2 id="abschnitt-3">3. Chat-Bot und OBS-Overlay</h2>
     <ul>
       <li>Der Bot liest den Chat der verbundenen Kanäle, um Befehle wie <code>!watchtime</code>, <code>!mitmachen</code> oder Hot Words zu verarbeiten.</li>
       <li><b>Watchtime:</b> Für <code>!watchtime</code> zählen wir je Zuschauer Twitch-ID, Name und die zugeschaute Zeit, dazu die öffentlich bei Twitch abrufbaren Daten „Follower seit“ und „Konto erstellt am“. Gezählt wird jede Minute, solange der Stream live ist, für alle, die Twitch als im Chat anwesend meldet; bekannte Chat-Bots zählen nicht. Streamer können die Watchtime eines früheren Bots (Name und Zeit) importieren.</li>
@@ -134,13 +146,13 @@
     <p><b>Noch nicht geöffnet:</b> Die Sponsoring-Börse öffnet am 1. Januar 2027, wenn unser Gewerbe gilt. Bis dahin nehmen wir keine Angebote an und verarbeiten hierfür keine Daten. Die folgenden Punkte gelten ab dem Start.</p>
     <!-- /vor-start:sponsoring -->
     <ul>
-      <li><b>Firmen:</b> Reicht eine Firma ein Angebot ein, speichern wir Firmenname, Kontakt-E-Mail, Webseite, Branche, die Angaben zum Angebot, das Logo und den Zeitpunkt, zu dem die Bedingungen für Firmen bestätigt wurden (als Nachweis). Die E-Mail-Adresse sieht nur das StreamHelp-Team (für Rückfragen und die Abrechnung). Firmenname, Angebot, Logo, Text, Code und Link sehen Streamer, für deren Kanalgröße das Angebot gilt; nach einer Zusage erscheinen sie im Stream des Kanals, im Chat und auf seinem öffentlichen Profil. Statt eines Kontos gibt es einen privaten Verwaltungs-Link; davon speichern wir nur einen nicht umkehrbaren Hash. Zum Schutz vor Spam zählen wir kurzzeitig, wie oft von einer IP-Adresse eingereicht wird (ohne sie zu speichern). Rechtsgrundlage: Anbahnung und Durchführung des Vertrags (Art. 6 Abs. 1 lit. b DSGVO).</li>
+      <li><b>Firmen:</b> Reicht eine Firma ein Angebot ein, speichern wir Firmenname, Kontakt-E-Mail, Webseite, Branche, die Angaben zum Angebot, das Logo und den Zeitpunkt, zu dem die Bedingungen für Firmen bestätigt wurden (als Nachweis). Die E-Mail-Adresse sieht nur das StreamHelp-Team (für Rückfragen und die Abrechnung). Firmenname, Angebot, Logo, Text, Code und Link sehen Streamer, für deren Kanalgröße das Angebot gilt; nach einer Zusage erscheinen sie im Stream des Kanals, im Chat und auf seinem öffentlichen Profil. Statt eines Kontos gibt es einen privaten Verwaltungs-Link; davon speichern wir nur einen nicht umkehrbaren Hash. Zum Schutz vor Spam zählen wir kurzzeitig, wie oft von einer IP-Adresse eingereicht wird (gespeichert wird sie dabei nur als Hash). Rechtsgrundlage: Anbahnung und Durchführung des Vertrags (Art. 6 Abs. 1 lit. b DSGVO).</li>
       <li><b>Streamer:</b> Bewirbt sich ein Streamer, sieht die Firma den Kanalnamen, das Bild von Twitch, die Nachricht und – nur wenn er zustimmt – seine Durchschnitts- und Spitzen-Zuschauerzahl und die Zahl der Streams der letzten 30 Tage. Ob ein Angebot zu seiner Kanalgröße passt, berechnen wir aus der Stream-Statistik, ohne sie weiterzugeben.</li>
       <li><b>Abrechnung über StreamHelp:</b> Wird diese Variante gewählt, schicken wir der Firma nach der Zusage eine Rechnung an ihre Kontakt-E-Mail und vermerken den Stand (Rechnung gestellt, bezahlt, ausgezahlt). Für Rechnungen und Auszahlungsbelege speichern wir Belegnummer, Empfänger (Firmen- bzw. Kanalname), Betrag, Vermittlungsgebühr und den Beleg selbst. Die Bankverbindung des Streamers fragen wir per E-Mail ab; sie wird nicht in der Datenbank gespeichert.</li>
       <li><b>E-Mails:</b> Die Firma bekommt Mails erst, nachdem wir ihr Angebot geprüft haben (Freigabe oder Absage), danach zu jeder Bewerbung und zur Rechnung. Streamer bekommen Mails zu Zusage, Absage, Zahlung und Auszahlung sowie – abschaltbar – zu neuen Angeboten, die zu ihrer Kanalgröße passen.</li>
     </ul>
 
-    <h2>4. Aufnahme-Studio</h2>
+    <h2 id="abschnitt-4">4. Aufnahme-Studio</h2>
     <p>Das Aufnahme-Studio nimmt Bildschirm, Kamera und Mikrofon nur in deinem Browser auf. Die Videos werden auf deinem PC gespeichert und nicht an uns übertragen.</p>
     <h3 id="emotes">Emote-Editor</h3>
     <p>Der Emote-Editor arbeitet in deinem Browser. Deine Emotes (Ebenen, Animation und die Bilder, die du hineinlädst) sichert er automatisch im Speicher deines Browsers (IndexedDB) – sie bleiben auf deinem Gerät, bis du sie unter „Meine Emotes“ löschst oder die Website-Daten im Browser löschst. Nur wenn du ein Emote ausdrücklich „im Konto“ sicherst (Wolken-Knopf), speichern wir es in deinem StreamHelp-Konto: Name, Format, ein kleines Vorschaubild und das Projekt mit den Bildern. Diese Daten kannst nur du sehen. Gibst du ein Emote unter „Im Stream benutzen“ für deinen Kanal frei, speichern wir das fertige Bild (GIF oder PNG) mit seinem Code-Wort öffentlich abrufbar, damit dein OBS-Overlay es im Emote-Regen zeigen kann – bis du es dort wieder entfernst. Rechtsgrundlage: Erfüllung des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO). Lade bitte nur Bilder hoch, an denen du die Rechte hast.</p>
@@ -160,13 +172,26 @@
 
     <h2 id="kontakt">7. Kontaktformular und KI-Hilfe</h2>
     <ul>
-      <li><b>Kontaktformular:</b> Wir speichern deine Nachricht, das gewählte Thema, die Sprache der Seite und – wenn du sie angibst – Name und E-Mail-Adresse, um dir zu antworten. Bist du angemeldet, verknüpfen wir die Nachricht mit deinem Konto. Zum Schutz vor Spam zählen wir kurzzeitig, wie oft von deiner IP-Adresse geschrieben wird (ohne sie zu speichern). Rechtsgrundlage: Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b bzw. f DSGVO).</li>
-      <li><b>KI-Hilfe:</b> Deine Frage und die letzten Fragen und Antworten des Gesprächs gehen an einen KI-Dienst, der die Antwort erzeugt – sonst nichts (kein Konto, kein Name). Ist kein KI-Dienst eingerichtet, sucht die Seite die Antwort selbst in den FAQ und es wird nichts übertragen. Bitte gib in die KI-Hilfe keine persönlichen Daten ein. Wir speichern die Fragen nicht.</li>
+      <li><b>Kontaktformular:</b> Wir speichern deine Nachricht, das gewählte Thema, die Sprache der Seite und – wenn du sie angibst – Name und E-Mail-Adresse, um dir zu antworten. Bist du angemeldet, verknüpfen wir die Nachricht mit deinem Konto. Zum Schutz vor Spam zählen wir kurzzeitig, wie oft von deiner IP-Adresse geschrieben wird (gespeichert wird sie dabei nur als Hash). Rechtsgrundlage: Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b bzw. f DSGVO).</li>
+      <li><b>KI-Hilfe:</b> Deine Frage und die letzten Fragen und Antworten des Gesprächs gehen an einen KI-Dienst (siehe <a href="#empfaenger">Empfänger</a>), der die Antwort erzeugt – sonst nichts (kein Konto, kein Name). Ist kein KI-Dienst eingerichtet, sucht die Seite die Antwort selbst in den FAQ und es wird nichts übertragen. Bitte gib in die KI-Hilfe keine persönlichen Daten ein. Wir speichern die Fragen nicht.</li>
     </ul>
 
-    <h2>8. Wie lange wir Daten speichern</h2>
+    <h2 id="bewerbung">8. Bewerbungen von Firmen und fürs Team</h2>
+    <p>Über <a href="bewerben.html">bewerben.html</a> können Firmen eine Zusammenarbeit anfragen und Personen sich für die freiwillige, unbezahlte Mitarbeit im Team bewerben.</p>
     <ul>
-      <li>Nachrichten aus dem Kontaktformular: bis die Anfrage erledigt ist, höchstens ein Jahr.</li>
+      <li><b>Firmen:</b> Wir speichern Firmenname, Ansprechperson, E-Mail-Adresse, Thema, eure Nachricht und – wenn angegeben – die Webseite.</li>
+      <li><b>Team:</b> Wir speichern den angegebenen Namen (ein Spitzname reicht), E-Mail-Adresse, Bereich, deine Nachricht und – wenn du sie angibst – Discord-Name, Zeit pro Woche und einen Link. Lebenslauf, Foto, Geburtsdatum, Zeugnisse oder Angaben zu Gesundheit, Religion oder Herkunft brauchen wir nicht; bitte schick sie uns nicht. Dass du mindestens 18 bist, bestätigst du nur mit einem Haken.</li>
+      <li><b>Dazu</b> speichern wir den Zeitpunkt, den Stand der Bewerbung und unsere Notiz dazu. Zum Schutz vor Spam zählen wir kurzzeitig, wie oft von einer IP-Adresse oder einem Konto gesendet wird; die IP-Adresse speichern wir dabei nur als Hash.</li>
+      <li><b>Wer das sieht:</b> nur der Betreiber von StreamHelp im geschützten Admin-Bereich. Die Hinweis-Mail über eine neue Bewerbung enthält keine Angaben von dir. Über Zu- oder Absagen entscheidet immer ein Mensch.</li>
+      <li><b>Wie lange:</b> Nach einer Absage löschen wir die Bewerbung nach 6 Monaten, damit wir auf mögliche Ansprüche antworten können. Bewerbungen ohne Entscheidung löschen wir nach 12 Monaten. Kommt eine Zusammenarbeit zustande, speichern wir die Angaben bis zu deren Ende. Du kannst deine Bewerbung jederzeit zurückziehen; dann löschen wir sie.</li>
+      <li><b>Rechtsgrundlage:</b> Prüfung und Anbahnung der Zusammenarbeit auf deine Anfrage hin (Art. 6 Abs. 1 lit. b DSGVO), bei Ansprechpersonen von Firmen unser berechtigtes Interesse am Kontakt zur Firma (lit. f). Die Aufbewahrung nach einer Absage stützt sich auf unser berechtigtes Interesse, uns gegen Ansprüche verteidigen zu können (lit. f).</li>
+      <li>Ohne Name, E-Mail-Adresse und Nachricht können wir eine Bewerbung nicht bearbeiten; alles andere ist freiwillig.</li>
+    </ul>
+
+    <h2 id="speicherdauer">9. Wie lange wir Daten speichern</h2>
+    <ul>
+      <li>Nachrichten aus dem Kontaktformular: bis die Anfrage erledigt ist, höchstens ein Jahr; danach werden sie automatisch gelöscht.</li>
+      <li>Bewerbungen von Firmen und fürs Team: 6 Monate nach einer Absage, ohne Entscheidung 12 Monate, bei einer Zusammenarbeit bis zu deren Ende (<a href="#bewerbung">Abschnitt 8</a>).</li>
       <li>Verlosungs- und Warteschlangen-Einträge: bis der Streamer die Runde bzw. Liste leert, höchstens so lange, wie der Kanal StreamHelp nutzt.</li>
       <li>Konto- und Watchtime-Daten: bis du die Löschung verlangst oder der Kanal StreamHelp nicht mehr nutzt.</li>
       <li>DiscordHelp: geschlossene Tickets 180 Tage nach dem Schließen; Einstellungen, solange der Kanal StreamHelp nutzt; TikTok-Schlüssel bis zum Trennen.</li>
@@ -176,27 +201,35 @@
       <li>Sponsoring-Börse: Angebote und Bewerbungen, solange das Angebot läuft, danach bis zum Ende der gesetzlichen Verjährung (3 Jahre); Rechnungen und Zahlungsbelege bei „Abrechnung über StreamHelp“ bis zu 10 Jahre (§ 147 AO, § 257 HGB).</li>
     </ul>
 
-    <h2>9. Empfänger</h2>
+    <h2 id="empfaenger">10. Empfänger</h2>
     <ul>
-      <li>Supabase (Supabase Pte. Ltd., Singapur; Datenbank und Server-Funktionen, Speicherort Frankfurt am Main), GitHub (Webseite), Twitch (Anmeldung, Chat, Erweiterung), Brevo (Sendinblue SAS, Frankreich; Versand der E-Mails); Cloudflare nur, wenn der Bot-Schutz eingerichtet ist.</li>
+      <li>Supabase (Supabase Pte. Ltd., Singapur; Datenbank und Server-Funktionen, Speicherort Frankfurt am Main), GitHub (Webseite), Twitch (Anmeldung, Chat, Erweiterung), Brevo (Brevo SAS, Frankreich; Versand der E-Mails); Cloudflare nur, wenn der Bot-Schutz eingerichtet ist.</li>
       <li>Deine Bank bzw. unsere Bank – für die Überweisung von Partner-Prämien; Organisationen sozialer Projekte – nur der Spendenbetrag.</li>
       <li>Ko-fi (Ko-fi Labs Ltd., Vereinigtes Königreich) – nur wenn der Streamer Ko-fi verbindet; Ko-fi schickt uns die Trinkgeld-Angaben.</li>
       <li>Discord – nur wenn der Streamer seinen Discord verbindet (Webhook, Anmeldung mit Discord oder DiscordHelp-Bot), mit den oben genannten Angaben. Folgst du auf der Startseite dem Link zum StreamHelp-Discord, gelten dort die Regeln von Discord.</li>
       <li>TikTok – nur wenn der Streamer sein TikTok-Konto mit DiscordHelp verbindet, für die Anmeldung und das Abrufen seiner Videos. YouTube (Google) – nur der Abruf des öffentlichen Video-Feeds.</li>
       <li>7TV, BetterTTV und FrankerFaceZ – nur wenn der Streamer deren Emotes im Overlay-Chat einschaltet, ausschließlich mit der Twitch-ID des Kanals (Abruf durch OBS).</li>
       <li>StreamElements (USA), Fossabot und Nightbot – nur wenn der Streamer unter „Alte Bots ersetzen“ Befehle holt, ausschließlich mit dem Twitch-Namen seines Kanals.</li>
-      <li>Für die KI-Hilfe – nur wenn eingerichtet – der jeweilige KI-Anbieter (z. B. Google oder Groq), ausschließlich mit dem Inhalt deiner Frage.</li>
+      <li>Für die KI-Hilfe – nur wenn eingerichtet – der jeweilige KI-Anbieter (Google, Groq oder OpenRouter, USA; OpenRouter leitet die Frage an den Anbieter des gewählten KI-Modells weiter), ausschließlich mit dem Inhalt deiner Frage.</li>
       <li>Der Streamer des jeweiligen Kanals und seine freigegebenen Mods sehen die Einträge in ihrem Kanal.</li>
       <li>Wo Anbieter außerhalb der EU sitzen, erfolgt die Übermittlung auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.</li>
     </ul>
 
-    <h2>10. Deine Rechte</h2>
+    <h2 id="rechte">11. Deine Rechte</h2>
     <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie auf Widerruf einer Einwilligung mit Wirkung für die Zukunft. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren – zuständig für uns ist der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit (HmbBfDI), Ludwig-Erhard-Straße 22, 20459 Hamburg, <a href="https://datenschutz-hamburg.de" rel="noopener" target="_blank">datenschutz-hamburg.de</a>. Schreib uns über den Kontakt oben – wir löschen deine Daten auf Anfrage.</p>
     <p><b>Widerspruchsrecht (Art. 21 DSGVO):</b> Verarbeiten wir Daten auf Grundlage eines berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO), kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen oder brauchen sie für Rechtsansprüche.</p>
-    <p><b>Pflicht zur Angabe, automatische Entscheidungen:</b> Du musst uns keine Daten geben. Ohne Konto kannst du das Dashboard nicht nutzen, ohne Freigabe der Twitch-ID in der Erweiterung nicht mitmachen. Automatische Entscheidungen nach Art. 22 DSGVO treffen wir nicht: Ob die Anforderungen des Partner-Programms erfüllt sind, berechnet StreamHelp, über Aufnahme, Prämien und Sperren entscheidet aber immer ein Mensch.</p>
+    <p><b>Pflicht zur Angabe, automatische Entscheidungen:</b> Du musst uns keine Daten geben. Ohne Konto kannst du das Dashboard nicht nutzen, ohne Freigabe der Twitch-ID in der Erweiterung nicht mitmachen. Automatische Entscheidungen nach Art. 22 DSGVO treffen wir nicht: Ob die Anforderungen des Partner-Programms erfüllt sind, berechnet StreamHelp, über Aufnahme, Prämien, Bewerbungen und Sperren entscheidet aber immer ein Mensch.</p>
 
-    <p><a href="impressum.html">Impressum</a> · <a href="cookies.html">Cookie-Richtlinie</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
-    <p><small>Stand: Dezember 2026</small></p>
+    <p><small>Stand: 24. Dezember 2026</small></p>
+  
+      </article>
+    </div>
   </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 StreamHelp · Hamburg</span>
+      <nav aria-label="Seiten"><a href="./">Startseite</a><a href="ueber-uns.html">Über uns</a><a href="partner.html">Partner</a><a href="bewerben.html">Bewerben</a><a href="./#kontakt">Kontakt</a></nav>
+    </div>
+  </footer>
 </body>
 </html>
